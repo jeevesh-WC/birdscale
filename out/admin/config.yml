@@ -1,0 +1,43 @@
+# Decap CMS runs entirely in the editor's browser and commits markdown straight
+# to GitHub. There is no server, which is what lets it work on shared hosting.
+#
+# Editors sign in with GitHub. Every save is a commit; the GitHub Action builds
+# the site and uploads it to Hostinger, so publishing is one click here.
+
+backend:
+  name: github
+  repo: baddesign12e123/Birdscale   # change if the repo moves
+  branch: main
+  commit_messages:
+    create: 'Content: create {{collection}} "{{slug}}"'
+    update: 'Content: update {{collection}} "{{slug}}"'
+    delete: 'Content: delete {{collection}} "{{slug}}"'
+
+# Drafts live on a branch and never reach the built site until published.
+publish_mode: editorial_workflow
+
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: blog
+    label: Articles
+    label_singular: Article
+    folder: content/blog
+    create: true
+    slug: '{{slug}}'
+    extension: md
+    summary: '{{title}} — {{publishedOn}}'
+    sortable_fields: [publishedOn, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: slug, label: URL slug, widget: string, hint: 'Lowercase words joined by hyphens. Changing this breaks existing links.' }
+      - { name: excerpt, label: Excerpt, widget: text, hint: 'One or two sentences. Shows on the listing and in search results.' }
+      - { name: topic, label: Topic, widget: string, default: 'Field notes' }
+      - { name: author, label: Author, widget: string, hint: 'A real named person. Do not publish under a placeholder.' }
+      - { name: authorRole, label: Author role, widget: string, required: false }
+      - { name: publishedOn, label: Published on, widget: datetime, date_format: 'YYYY-MM-DD', time_format: false, format: 'YYYY-MM-DD' }
+      - { name: cover, label: Cover image, widget: image, required: false, hint: 'A real capture. The site claims real outputs, not renders.' }
+      - { name: disclaimer, label: Disclaimer, widget: text, required: false, hint: 'Use where the article touches legal, financial or regulatory ground.' }
+      - { name: draft, label: Draft, widget: boolean, default: true, hint: 'A draft is never built into the live site.' }
+      - { name: body, label: Body, widget: markdown }

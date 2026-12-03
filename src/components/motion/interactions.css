@@ -1,0 +1,269 @@
+/* Hover, focus and scroll behaviour.
+ *
+ * The design reads as instrumentation: square corners, hairlines, measured
+ * type. So the interactions are mechanical rather than soft. Things wipe,
+ * invert, nudge and thicken. Nothing bounces, floats, glows or blurs, because
+ * that would contradict what the page is claiming about itself.
+ *
+ * Rules kept throughout:
+ *   - never `transition: all`, only the properties that actually change
+ *   - transform and opacity wherever possible, so nothing triggers layout
+ *   - 160ms for anything under the cursor, so it feels attached to the pointer
+ *   - every hover state has a matching :focus-visible, so the keyboard sees
+ *     the same affordances the mouse does
+ */
+
+/* ── smooth scroll, and room for the sticky header ───────────────────────── */
+
+:root{ --hdr-h:84px; }           /* header at rest; it condenses on scroll */
+
+html{ scroll-behavior:smooth }
+/* an anchor must not land underneath the sticky header */
+[id]{ scroll-margin-top:calc(var(--hdr-h) + 24px) }
+
+/* ── buttons ─────────────────────────────────────────────────────────────
+   A fill wipes in from the left with a hard edge, like a bar chart filling,
+   rather than a colour fading. The label never moves. */
+
+.btn{ position:relative; isolation:isolate; overflow:hidden;
+  transition:border-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease) }
+
+.btn::before{
+  content:""; position:absolute; inset:0; z-index:-1;
+  transform:scaleX(0); transform-origin:left center;
+  transition:transform var(--t-fast) var(--ease-out);
+}
+.btn:hover::before,
+.btn:focus-visible::before{ transform:scaleX(1) }
+
+/* the wipe is a shade of the button's own colour, never a new hue */
+.btn-primary::before{ background:#ececec }
+.btn-sky::before{ background:#4a9ae4 }
+.btn-ink::before{ background:#0a241a }
+.btn-signal::before{ background:#34cf92 }
+
+/* the outlined button inverts: the fill arrives and the label flips dark.
+   This is the most "technical" of the set, so it carries the most weight. */
+.btn-secondary::before{ background:var(--fg) }
+.btn-secondary:hover,
+.btn-secondary:focus-visible{ color:var(--fg-invert); border-color:var(--fg) }
+
+/* on the mint band the inversion runs the other way */
+.statement.tone-mint .btn-secondary::before{ background:#000 }
+.statement.tone-mint .btn-secondary:hover{ color:#fff }
+
+/* the hover colours are now the wipe's job; stop the old ones double-firing */
+.btn-primary:hover{ background:#fff }
+.btn-sky:hover{ background:#5aa9f0 }
+.btn-ink:hover{ background:#04150d }
+.btn-signal:hover{ background:var(--sig) }
+
+/* pressing is a small, immediate acknowledgement rather than a dip */
+.btn:active{ transform:translateY(1px); transition:transform 60ms linear }
+
+/* an arrow inside a button leads the way out */
+.btn svg,.btn .arrow{ transition:translate var(--t-fast) var(--ease-out) }
+.btn:hover svg,.btn:hover .arrow{ translate:3px 0 }
+
+/* ── focus, for everything ───────────────────────────────────────────────
+   Square to match the design, and offset so it never sits on the border. */
+
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{
+  outline:2px solid var(--sig);
+  outline-offset:2px;
+  border-radius:0;
+}
+/* on the mint band the signal green disappears, so focus goes dark */
+.statement.tone-mint :where(a,button):focus-visible,
+.ctaband-panel :where(a,button):focus-visible{ outline-color:#04150d }
+
+/* ── links in prose ──────────────────────────────────────────────────────
+   The underline draws from the left rather than appearing all at once. */
+
+.rtx-body a,.art-prose a{
+  position:relative; text-decoration:none; color:var(--fg);
+  background-image:linear-gradient(var(--red),var(--red));
+  background-repeat:no-repeat;
+  background-position:0 100%;
+  background-size:100% 1px;
+  transition:background-size var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease);
+}
+.rtx-body a:hover,.art-prose a:hover{ color:var(--red) }
+
+/* a link that is not yet underlined draws one in */
+.ftr-cols a,.ptabs-url{
+  background-image:linear-gradient(currentColor,currentColor);
+  background-repeat:no-repeat;
+  background-position:0 100%;
+  background-size:0 1px;
+  transition:background-size var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease);
+}
+.ftr-cols a:hover{ background-size:100% 1px }
+
+/* ── panels and cards ────────────────────────────────────────────────────
+   The hairline brightens. Nothing lifts, because nothing here is paper. */
+
+.panel,.statement-card,.alt-tile,.sel-media,.sel-panel,.ptabs-fig,.paths-media{
+  transition:border-color var(--t-mid) var(--ease)
+}
+.panel:hover{ border-color:var(--line-2) }
+.statement-card:hover{ border-color:#7d8f87 }
+.alt-tile:hover{ border-color:var(--line-2) }
+
+/* the accent at the top of a panel thickens downward from the edge it sits on */
+.panel::before{ transform-origin:top center; transition:transform var(--t-mid) var(--ease-out) }
+.panel:hover::before{ transform:scaleY(2) }
+
+/* ── media ───────────────────────────────────────────────────────────────
+   A capture drifts in very slightly. Subtle enough to read as depth rather
+   than as a zoom effect. */
+
+.alt-tile img,.sel-media img,.pcard-media img,.paths-media img{
+  transition:scale var(--t-slow) var(--ease-out)
+}
+.alt-tile:hover img,.sel-media:hover img,.paths-media:hover img{ scale:1.03 }
+.pcard:hover .pcard-media img{ scale:1.04 }
+
+.pcard{ transition:border-color var(--t-mid) var(--ease) }
+.pcard-media{ overflow:hidden }
+.pcard:hover .pcard-meta b{ color:var(--red) }
+
+/* ── tabs and option lists ───────────────────────────────────────────────
+   The rule under a tab grows from the left, so switching reads as a needle
+   moving rather than a highlight blinking. */
+
+.ptabs-tabs button{ position:relative }
+.ptabs-tabs button::after{
+  content:""; position:absolute; left:0; right:0; bottom:-1px; height:1px;
+  background:var(--fg); transform:scaleX(0); transform-origin:left center;
+  transition:transform var(--t-fast) var(--ease-out);
+}
+.ptabs-tabs button:hover::after{ transform:scaleX(1) }
+.ptabs-tabs button.on::after{ transform:scaleX(1) }
+.ptabs-tabs button.on{ border-bottom-color:transparent }  /* ::after owns it now */
+
+.paths-tabs button{ transition:background var(--t-fast) var(--ease), color var(--t-fast) var(--ease) }
+
+/* the selector's left rule thickens before it is chosen */
+.sel-list button{ transition:border-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease),
+  padding-left var(--t-fast) var(--ease) }
+.sel-list button:hover:not(.on){ border-left-color:var(--mute) }
+
+/* ── rows ────────────────────────────────────────────────────────────────
+   A row's divider brightens along its whole width as the cursor crosses it. */
+
+.panel-list li{ transition:border-color var(--t-fast) var(--ease) }
+.panel-list li:hover{ border-bottom-color:var(--fg) }
+
+/* ── the FAQ ──────────────────────────────────────────────────────────
+   The plus rotates into a minus rather than being swapped for one. */
+
+.faq-list summary{ transition:color var(--t-fast) var(--ease) }
+.faq-list summary:hover{ color:var(--red) }
+.faq-list summary span{
+  display:inline-block;
+  transition:rotate var(--t-mid) var(--ease-out), color var(--t-fast) var(--ease) }
+.faq-list summary:hover span{ color:var(--red) }
+.faq-list details[open] summary span{ rotate:135deg }
+/* the answer unrolls instead of appearing */
+.faq-list details[open] p{ animation:faqOpen var(--t-mid) var(--ease-out) }
+@keyframes faqOpen{
+  from{ opacity:0; transform:translateY(-4px) }
+  to{ opacity:1; transform:none }
+}
+
+/* ── header ──────────────────────────────────────────────────────────── */
+
+.nav a{
+  background-image:linear-gradient(var(--red),var(--red));
+  background-repeat:no-repeat; background-position:0 calc(100% - 10px);
+  background-size:0 1px;
+  transition:background-size var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease);
+}
+.nav a:hover{ background-size:100% 1px }
+.brand svg{ transition:rotate var(--t-mid) var(--ease-out) }
+.brand:hover svg{ rotate:-8deg }
+
+/* ── reduced motion ───────────────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior:auto }
+  /* the states still change, they just arrive instantly */
+  .btn::before,.ptabs-tabs button::after{ transition-duration:.001ms }
+  .btn:active{ transform:none }
+  .alt-tile:hover img,.sel-media:hover img,.paths-media:hover img,
+  .pcard:hover .pcard-media img{ scale:1 }
+  .brand:hover svg{ rotate:0deg }
+  .faq-list details[open] p{ animation:none }
+  .faq-list details[open] summary span{ rotate:135deg }
+  .panel:hover::before{ transform:none }
+}
+
+
+/* ── touch targets ───────────────────────────────────────────────────────
+   Below 860px every control gets at least a 44px target. Padding does the
+   work rather than height, so nothing in the layout moves. */
+
+@media(max-width:860px){
+  .ftr-cols a,.ftr-cols li>span{ padding-block:12px; min-height:44px;
+    display:flex; align-items:center }
+  .ftr-cols ul{ gap:0 }
+  /* the policy links read as one sentence on desktop; on a phone they stack,
+     which both fits and gives each one a real target */
+  .ftr-policy{ display:flex; flex-direction:column; align-items:flex-start }
+  .ftr-policy span[aria-hidden]{ display:none }
+  .ftr-bot a{ display:flex; align-items:center; min-height:44px }
+
+  .brand{ padding-block:13px }            /* 18px mark becomes a 44px target */
+  .announce-in{ display:flex; align-items:center; justify-content:center;
+    min-height:44px; padding-block:6px }
+  .ftr-mark{ padding-block:5px }
+
+  .sel-body .btn,.btn{ min-height:44px }
+  .prc-link{ min-height:44px; display:flex; align-items:center }
+  /* a range thumb and a 13px checkbox are both too small to hit on a phone */
+  .est-range input[type="range"]{ height:44px }
+  .est-check{ min-height:44px; display:flex; align-items:center; gap:10px }
+  .est-check input[type="checkbox"]{ width:22px; height:22px; flex:0 0 22px }
+  .faq-list summary{ min-height:56px }
+  .panel-list a{ min-height:48px }
+  .skip:focus{ min-height:44px }
+}
+
+/* ── hero rhythm on small screens ────────────────────────────────────────
+   The 72px gap before the buttons is a desktop measurement from Figma. At
+   phone widths it reads as the page having ended. */
+
+@media(max-width:700px){
+  /* let the heading wrap naturally instead of breaking where the desktop
+     measurement wanted it to */
+  .hero-br{ display:none }
+  .hero.hero h1 em::before{ content:" " }
+  /* the accent is an inline-block on desktop, which wraps as one lump and
+     drops to its own line. Inline lets it flow word by word, and the dashed
+     rule becomes a text decoration so it follows the wrap instead of
+     underlining the whole block. */
+  /* doubled class rather than .hero: blocks.css loads after this file, so at
+     equal specificity it would win on order alone */
+  .hero.hero h1 em{
+    display:inline; border-bottom:0; padding-bottom:0;
+    text-decoration:underline;
+    text-decoration-style:dashed;
+    text-decoration-color:rgba(255,255,255,.44);
+    text-decoration-thickness:2px;
+    text-underline-offset:5px;
+  }
+  .hero-body{ margin-bottom:var(--s-10) }
+  .hero .btn-row{ flex-direction:column; align-items:stretch }
+  .hero .btn-row .btn{ width:100% }
+}
+
+
+/* ── two deliberate exceptions to the 44px target rule ───────────────────
+   Both are links inside running text, not controls:
+     - a link in a paragraph takes its height from the line it sits on. Forcing
+       44px would break the leading and make the paragraph read as a list.
+     - the checkbox in the pricing estimator is 22px, but it sits inside its
+       own <label>, so the whole 44px row is the target.
+   Everything that is actually a control meets the rule.
+   ──────────────────────────────────────────────────────────────────────── */

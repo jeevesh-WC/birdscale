@@ -1,0 +1,553 @@
+[Build Overview] 1280x8962  6:848
+  [Frame 6] 1280x111  6:849
+    [HorizontalBorder] 1280x38  6:850
+      [Mask Group] 358x37  6:851
+      [Mask Group] 358x37  6:854
+      [Link] 504x21  6:857
+        TEXT: The Periyanayagi Amman Lake dashboard is live: restoration tracked acre by acre. See it ›
+    [Header - HEADER] 1280x73  6:859
+      [Container] 1280x40  6:860
+        [Link - Birdscale home:margin] 162x18  6:861
+          [Link - Birdscale home] 142x18  6:862
+            [SVG] 32x18  6:863
+            [Container] 101x16  6:865
+              TEXT: BIRDSCALE
+        [List] 570x40  6:867
+          [Item] 81x40  6:868
+            [Button] 81x40  6:869
+              TEXT: Products
+              [SVG] 9x9  6:871
+          [Item] 86x40  6:873
+            [Button] 86x40  6:874
+              TEXT: Industries
+              [SVG] 9x9  6:876
+          [Item] 125x40  6:878
+            [Button] 125x40  6:879
+              TEXT: Carbon projects
+              [SVG] 9x9  6:881
+          [Item] 119x40  6:883
+            [Button] 119x40  6:884
+              TEXT: Expert services
+              [SVG] 9x9  6:886
+          [Item] 69x40  6:888
+            [Button] 69x40  6:889
+              TEXT: Pricing
+              [SVG] 9x9  6:891
+          [Item] 90x40  6:893
+            [Button] 90x40  6:894
+              TEXT: Resources
+              [SVG] 9x9  6:896
+        [Container] 328x37  6:898
+          [Link] 114x37  6:899
+            TEXT: For landowners
+          [Link] 66x34  6:901
+            TEXT: Login
+          [Link] 132x34  6:903
+            TEXT: Request a demo
+  [Frame 110] 1280x8791  6:905
+    [Frame 108] 1280x1100  6:906
+      [Container] 1200x150  6:907
+        [Container] 825x150  6:908
+          TEXT: Know the true state of every site, every month.
+          TEXT: Drone, 360° and LiDAR captures turned into measured progress, verified quantities and finish-date forecasts. Your engineer, client and authority
+        [Frame 99] 343x40  6:911
+          [Frame 52] 343x40  6:912
+            [Link] 150x40  6:913
+              TEXT: Request a demo
+            [Link] 179x40  6:915
+              TEXT: See a sample report
+      [Frame 129] 1200x910  6:917
+        [How the product connects] 1200x490  6:918
+          [Background+Border] 300x240  6:919
+            [HorizontalBorder] 298x30  6:920
+              [Margin] 239x11  6:924
+                [Container] 145x11  6:925
+                  TEXT: app.birdscale.* / build
+            [Container] 298x208  6:927
+              [Container] 270x98  6:928
+                [Border] 131x98  6:929
+                  [Container] 109x25  6:930
+                    TEXT: Physical progress
+                  [Container] 109x26  6:932
+                    TEXT: 62.4%
+                  TEXT: Small → −3.1 pts
+                [Border] 131x86  6:935
+                  [Container] 109x13  6:936
+                    TEXT: Forecast finish
+                  [Container] 109x26  6:938
+                    TEXT: +18 d
+                  TEXT: Small → Build AI
+              [Container] 270x72  6:941
+          [Border] 730x224  6:1075
+            [Background] 353x81  6:1076
+              [Container] 317x21  6:1077
+                TEXT: Birdscale Build
+              TEXT: Build 360 · Build Safe · Build AI
+            [Background] 214x13  6:1080
+              TEXT: Highway package 3 · Ch 0–20 km
+            [Container] 684x68  6:1082
+              [Background+Border] 219x68  6:1084
+                [Container] 189x21  6:1085
+                  TEXT: Drone capture
+                [Container] 189x15  6:1087
+                  TEXT: monthly · 2 cm/px
+                  [Emphasis] 9x15  6:1089
+                    TEXT: ✓
+              [Background+Border] 219x68  6:1091
+                [Container] 189x21  6:1092
+                  TEXT: 360° camera
+                [Container] 189x15  6:1094
+                  TEXT: walk-throughs
+                  [Emphasis] 9x15  6:1096
+                    TEXT: ✓
+              [Background+Border] 219x68  6:1098
+                [Container] 189x21  6:1099
+                  TEXT: LiDAR
+                [Container] 189x15  6:1101
+                  TEXT: ±5 cm volumes
+                  [Emphasis] 9x15  6:1103
+                    TEXT: ✓
+          [Paragraph+Background+Border+OverlayBlur] 270x83  6:1106
+            TEXT: Build AI decision
+            TEXT: Ch 14–17 km is 9 days behind. Root cause: material haul.
+        [Container] 1200x396  6:1109
+          [Figure] 588x396  6:1110
+            [Container] 185x87  6:1111
+              [Emphasis] 185x21  6:1112
+                TEXT: The package from the air
+              TEXT: One flight, the whole site, the same path every cycle
+            [Figcaption] 586x33  6:1115
+              TEXT: Real capture · client permission
+          [Figure] 282x186  6:1118
+            [Container] 169x48  6:1119
+              [Emphasis] 168x21  6:1120
+                TEXT: On the pad
+              TEXT: Aircraft before take-off
+            [Figcaption] 280x33  6:1123
+              TEXT: Real capture
+          [Figure] 282x186  6:1126
+            [Container] 113x48  6:1127
+              [Emphasis] 113x21  6:1128
+                TEXT: Interior
+              TEXT: 360° walkthrough
+            [Figcaption] 280x33  6:1131
+              TEXT: Real capture
+          [Figure] 588x186  6:1134
+            [Container] 185x67  6:1135
+              [Emphasis] 185x21  6:1136
+                TEXT: The cut face
+              TEXT: Earthwork with the level line visible
+            [Figcaption] 586x33  6:1139
+              TEXT: Real capture
+    [Container] 1280x2041  6:1142
+      TEXT: One capture, five days, a decision. Then it happens again next month, and the record builds itself.
+      [Frame 109] 1200x1914  6:1144
+        [Frame 148] 1200x317  6:1145
+          [Container] 449x200  6:1146
+            [Heading 3] 449x38  6:1147
+              TEXT: We fly the site
+            TEXT: Your date, your access. Our pilots or your own team.
+            [List] 449x95  6:1150
+              [Item] 449x21  6:1151
+                TEXT: Drone for the whole package
+              [Item] 449x21  6:1154
+                TEXT: 360° walkthrough for interiors
+              [Item] 449x21  6:1157
+                TEXT: Fixed cameras where the site needs them
+          [Container] 720x317  6:1160
+            [Figure] 348x316  6:1161
+              [Background+Border] 348x316  6:1162
+                TEXT: Real Capture
+            [Figure] 348x282  6:1165
+              [Background+Border] 348x281  6:1166
+                TEXT: Real capture, permission
+        [Frame 100] 1193x316  6:1169
+          [Frame 149] 720x316  6:1170
+            [Figure] 348x316  6:1171
+              [Background+Border] 348x316  6:1172
+                [Container] 90x34  6:1173
+                  TEXT: Point cloud of the corridor
+              TEXT: Real output
+            [Figure] 348x281  6:1177
+              [Background+Border] 348x281  6:1178
+                [Container] 96x34  6:1179
+                  TEXT: The model reading a frame
+              TEXT: Schematic
+          [Container] 449x206  6:1183
+            [Heading 3] 449x44  6:1184
+              TEXT: The AI reads it
+            TEXT: Compared against your plan, not against last month’s claim.
+            [List] 449x95  6:1187
+              [Item] 449x21  6:1188
+                TEXT: Aligned to your CAD or BIM model
+              [Item] 449x21  6:1191
+                TEXT: Compared against the previous cycle
+              [Item] 449x21  6:1194
+                TEXT: 24 detection classes on a construction site
+        [Frame 101] 1193x341  6:1197
+          [Container] 449x225  6:1198
+            [Heading 3] 449x44  6:1199
+              TEXT: Everything is measured
+            [Container] 365x38  6:1201
+              TEXT: Progress, quantities, deviations and breaches, each one located.
+            [List] 449x95  6:1203
+              [Item] 449x21  6:1204
+                TEXT: Progress by activity, floor or chainage
+              [Item] 449x21  6:1207
+                TEXT: Volumes to about ±5 cm
+              [Item] 449x21  6:1210
+                TEXT: Safety breaches with timestamps
+          [Container] 720x341  6:1213
+            [Figure] 422x316  6:1214
+              [Background+Border] 422x316  6:1215
+                [Container] 90x34  6:1216
+                  TEXT: Point cloud of the corridor
+              TEXT: Real output
+            [Figure] 281x281  6:1220
+              [Background+Border] 281x281  6:1221
+                [Container] 96x34  6:1222
+                  TEXT: The model reading a frame
+              TEXT: Schematic
+        [Article] 1200x342  6:1226
+          [Frame 102] 1200x341  6:1227
+            [Container] 720x341  6:1228
+              [Figure] 418x316  6:1229
+                [Background+Border] 418x316  6:1230
+                  TEXT: Studio photo
+              [Figure] 278x276  6:1233
+                [Background+Border] 278x276  6:1234
+                  [Container] 70x34  6:1235
+                    TEXT: Quantities spreadsheet
+                  TEXT: Screenshot
+            [Container] 449x225  6:1239
+              [Heading 3] 449x44  6:1240
+                TEXT: Your pack is built
+              TEXT: One document your engineer, client and the authority all accept.
+              [List] 449x95  6:1243
+                [Item] 449x21  6:1244
+                  TEXT: Progress report, submittable as it stands
+                [Item] 449x21  6:1247
+                  TEXT: Quantities formatted for the RA bill
+                [Item] 449x21  6:1250
+                  TEXT: The spreadsheet behind every figure
+        [Article] 1200x342  6:1253
+          [Frame 103] 1193x341  6:1254
+            [Container] 449x206  6:1255
+              [Heading 3] 449x44  6:1256
+                TEXT: You decide
+              TEXT: One recommended action, and the data it came from.
+              [List] 449x95  6:1259
+                [Item] 449x21  6:1260
+                  TEXT: One action per cycle, not a list
+                [Item] 449x21  6:1263
+                  TEXT: The captures behind it, linked
+                [Item] 449x21  6:1266
+                  TEXT: Forecast finish date, and why it moved
+            [Container] 720x341  6:1269
+              [Figure] 348x316  6:1270
+                [Background+Border] 348x316  6:1271
+                  [Container] 122x34  6:1272
+                    TEXT: Recommendation card with its evidence
+                TEXT: Screenshot
+              [Figure] 348x276  6:1276
+                [Background+Border] 348x276  6:1277
+                  TEXT: Real, with consent
+    [Frame 107] 1200x555  6:1280
+      [Frame 112] 1200x262  6:1281
+        TEXT: What changes when the record measures itself.
+        [Overlay+Border] 1200x190  6:1283
+          [Background] 299x188  6:1284
+            [Container] 251x30  6:1285
+              TEXT: ±5 cm
+            TEXT: Volume accuracy, so the quantity in the bill is the quantity on the ground.
+          [Background] 299x188  6:1288
+            [Container] 251x30  6:1289
+              TEXT: 5 days
+            TEXT: Capture on day one, decision on day five, every cycle.
+          [Background] 299x188  6:1292
+            [Container] 251x29  6:1293
+              TEXT: To confirm
+            TEXT: Share of monthly reporting hours the pack removes from your team.
+          [Background] 299x188  6:1296
+            [Container] 251x29  6:1297
+              TEXT: To confirm
+            TEXT: Rework avoided by catching deviation before the pour.
+      [Frame 111] 1200x253  6:1300
+        TEXT: The same record, read three different ways.
+        [Overlay+Border] 1200x181  6:1302
+          [Article] 399x179  6:1303
+            [Container] 347x26  6:1304
+              TEXT: Capital protection
+            TEXT: Catch rework before the pour rather than after it, and see every site in the portfolio on the same basis.
+          [Article] 399x179  6:1307
+            [Container] 347x26  6:1308
+              TEXT: Execution speed
+            TEXT: Stop chasing photographs and claimed percentages. The monthly record builds itself from the capture.
+          [Article] 399x179  6:1311
+            [Container] 347x26  6:1312
+              TEXT: Accepted evidence
+            TEXT: Quantities measured rather than claimed, each one pinned to a location you can go and stand in.
+    [Frame 106] 1200x767  6:1315
+      [Frame 105] 1200x88  6:1316
+        TEXT: Your finish date, before your schedule shows it.
+        TEXT: Build compares every monthly capture with your plan and BOQ, and Build AI tells you what is slipping, why, and what to do next.
+      [Frame 104] 1200x639  6:1319
+        [Background+Border] 1200x370  6:1320
+          [Container] 1198x368  6:1321
+            [Container] 838x368  6:1322
+              [Img - Measured progress against plan by month; measured falls behind from December] 838x322  6:1323
+                [np-svg] 798x282  6:1324
+                  [Group] 762x16  6:1325
+                    TEXT: Apr
+                    TEXT: May
+                    TEXT: Jun
+                    TEXT: Jul
+                    TEXT: Aug
+                    TEXT: Sep
+                    TEXT: Oct
+                    TEXT: Nov
+                    TEXT: Dec
+                    TEXT: Jan
+                    TEXT: Feb
+                    TEXT: Mar
+              [Frame 153] 330x12  6:1554
+                [Container] 152x12  6:1555
+                  TEXT: Measured progress
+                [Container] 47x12  6:1558
+                  TEXT: Plan
+                [Container] 99x12  6:1561
+                  TEXT: Behind plan
+            [VerticalBorder] 300x367  6:1564
+              [Container] 251x46  6:1565
+                TEXT: +18 days
+              TEXT: Measured progress fell behind plan from week 9. Build AI traced it to material haul on Ch 14–17 km and flagged it before the schedule showed it.
+        [Container] 1200x269  6:1568
+          [VerticalBorder] 400x269  6:1569
+            [Frame 152] 347x155  6:1570
+              [SVG] 160x110  6:1571
+              TEXT: Measured, not reported
+            TEXT: Progress and volumes come from the capture itself, not from a site update.
+          [VerticalBorder] 400x269  6:1582
+            [Frame 151] 347x155  6:1583
+              [SVG] 160x110  6:1584
+              TEXT: Explained, not just flagged
+            TEXT: Every alert says why it happened: haul cycles, crew levels, weather or design changes.
+          [VerticalBorder] 400x269  6:1590
+            [Frame 150] 347x155  6:1591
+              [SVG] 160x110  6:1592
+              TEXT: Ready for the review
+            TEXT: Decisions arrive before the monthly progress meeting, in the same report pack.
+    [Frame 113] 1200x493  6:1598
+      [Heading 2] 1200x48  6:1599
+        TEXT: What a month looks like now, and what it looks like with Build.
+      [Overlay+Border] 1200x405  6:1601
+        [Background] 598x403  6:1602
+          TEXT: Without Build
+          [List] 546x286  6:1604
+            [Item] 546x49  6:1605
+              [Container] 16x20  6:1606
+                TEXT: ×
+              [Container] 518x49  6:1608
+                [Container] 518x20  6:1609
+                  TEXT: Photos in WhatsApp
+                TEXT: Scattered across phones, impossible to compare month to month
+            [Item] 546x49  6:1612
+              [Container] 16x20  6:1613
+                TEXT: ×
+              [Container] 518x49  6:1615
+                [Container] 518x20  6:1616
+                  TEXT: Reports weeks late
+                TEXT: By the time it arrives the decision has already been made
+            [Item] 546x49  6:1619
+              [Container] 16x20  6:1620
+                TEXT: ×
+              [Container] 518x49  6:1622
+                [Container] 518x20  6:1623
+                  TEXT: Quantities disputed
+                TEXT: Contractor claims one number, consultant claims another
+            [Item] 546x69  6:1626
+              [Container] 16x20  6:1627
+                TEXT: ×
+              [Container] 518x69  6:1629
+                [Container] 518x20  6:1630
+                  TEXT: A site visit to verify
+                TEXT: Someone travels for a day to look at something a capture already saw
+        [Background] 598x403  6:1633
+          TEXT: With Build
+          [List] 546x266  6:1635
+            [Item] 546x49  6:1636
+              [Container] 16x20  6:1637
+                TEXT: •
+              [Container] 518x49  6:1639
+                [Container] 518x20  6:1640
+                  TEXT: One record per site
+                TEXT: Every capture on the same basis, every month, going back
+            [Item] 546x49  6:1643
+              [Container] 16x20  6:1644
+                TEXT: •
+              [Container] 518x49  6:1646
+                [Container] 518x20  6:1647
+                  TEXT: The pack on day five
+                TEXT: Capture on day one, decision on day five, every cycle
+            [Item] 546x49  6:1650
+              [Container] 16x20  6:1651
+                TEXT: •
+              [Container] 518x49  6:1653
+                [Container] 518x20  6:1654
+                  TEXT: Quantities measured
+                TEXT: Volumes to about ±5 cm, the same number for everyone
+            [Item] 546x49  6:1657
+              [Container] 16x20  6:1658
+                TEXT: •
+              [Container] 518x49  6:1660
+                [Container] 518x20  6:1661
+                  TEXT: Verified from your desk
+                TEXT: Go to site because you chose to, not to find out what happened
+    [Section] 1280x1627  6:1664
+      [Container] 1280x1527  6:1665
+        [Frame 122] 1200x418  6:1666
+          TEXT: One site, twelve cycles.
+          [Frame 121] 1200x330  6:1668
+            [Frame 120] 618x330  6:1669
+              [Frame 119] 568x156  6:1670
+                [Heading 3] 568x39  6:1671
+                  TEXT: The case study slot
+                [Container] 568x93  6:1673
+                  TEXT: Build has no published case study yet. Earth has the Periyanayagi Amman Lake dashboard, but that is a restoration project and it does not make t
+              [Frame 118] 568x64  6:1675
+                [Frame 117] 190x64  6:1676
+                  TEXT: Site
+                  TEXT: To confirm
+                [Frame 116] 190x64  6:1679
+                  TEXT: To confirm
+                  TEXT: Outcome
+                [Frame 115] 189x64  6:1682
+                  TEXT: Cycles
+                  TEXT: To confirm
+            [Background+Border] 582x330  6:1685
+              [Container] 120x63  6:1686
+                TEXT: Image placeholder The site, flown 4:3
+        [Frame 123] 1200x388  6:1688
+          TEXT: What the people using it say
+          [Frame 124] 1200x300  6:1690
+            [Figure] 400x300  6:1691
+              [Blockquote:margin] 348x113  6:1692
+                [Blockquote] 348x93  6:1693
+                  TEXT: Quotation placeholder. One or two sentences in the client’s own words about what changed, approved in writing before it goes live.
+              [Figcaption] 348x64  6:1695
+                [Container] 348x21  6:1696
+                  TEXT: Name, role
+                TEXT: Contractor
+            [Figure] 400x300  6:1699
+              [Blockquote:margin] 348x113  6:1700
+                [Blockquote] 348x93  6:1701
+                  TEXT: Quotation placeholder. One or two sentences in the client’s own words about what changed, approved in writing before it goes live.
+              [Figcaption] 348x64  6:1703
+                [Container] 348x21  6:1704
+                  TEXT: Name, role
+                TEXT: Client or authority
+            [Figure] 400x300  6:1707
+              [Blockquote:margin] 348x113  6:1708
+                [Blockquote] 348x93  6:1709
+                  TEXT: Quotation placeholder. One or two sentences in the client’s own words about what changed, approved in writing before it goes live.
+              [Figcaption] 348x64  6:1711
+                [Container] 348x21  6:1712
+                  TEXT: Name, role
+                TEXT: Consultant
+        [Frame 127] 1000x625  6:1715
+          TEXT: Your questions, answered
+          [Frame 125] 1000x537  6:1717
+            [Details] 1000x57  6:1718
+              [Slot → Summary] 1000x56  6:1719
+                TEXT: Do I need my own drones or pilots?
+                [Container] 9x23  6:1721
+                  TEXT: ⌄
+            [Details] 1000x78  6:1723
+              [Slot → Summary] 1000x56  6:1724
+                TEXT: How often is my site captured?
+                [Container] 9x23  6:1726
+                  TEXT: ⌄
+            [Details] 1000x78  6:1728
+              [Slot → Summary] 1000x56  6:1729
+                TEXT: Who handles drone permissions?
+                [Container] 9x23  6:1731
+                  TEXT: ⌄
+            [Details] 1000x78  6:1733
+              [Slot → Summary] 1000x56  6:1734
+                TEXT: How accurate are the volumes?
+                [Container] 9x23  6:1736
+                  TEXT: ⌄
+            [Details] 1000x78  6:1738
+              [Slot → Summary] 1000x56  6:1739
+                TEXT: Which plan do I need?
+                [Container] 9x23  6:1741
+                  TEXT: ⌄
+            [Details] 1000x78  6:1743
+              [Slot → Summary] 1000x56  6:1744
+                TEXT: Who owns the data?
+                [Container] 9x23  6:1746
+                  TEXT: ⌄
+            [Details] 1000x78  6:1748
+              [Slot → Summary] 1000x56  6:1749
+                TEXT: Can I start with one site?
+                [Container] 9x23  6:1751
+                  TEXT: ⌄
+    [Frame 128] 1200x553  6:1753
+      [Heading 2] 1200x38  6:1754
+        TEXT: Your site data works across Birdscale.
+        TEXT: Use the same captures for restoration, land and carbon work, or hire our team to capture them.
+      [Container] 1200x475  6:1757
+        [Link] 288x309  6:1758
+          [Container] 288x30  6:1759
+            TEXT: Birdscale Earth.
+          [Background+Border] 288x232  6:1761
+            [HorizontalBorder] 258x23  6:1762
+              [Container] 125x12  6:1763
+                TEXT: Earth Restore
+              [Container] 58x12  6:1765
+                TEXT: ● live
+            [Overlay+Border] 258x94  6:1767
+              [Container] 236x21  6:1768
+                TEXT: Earth AI
+              TEXT: Prosopis regrowth on the north bank.
+          TEXT: Explore Earth →
+        [Link:margin] 288x360  6:1772
+          [Link] 288x288  6:1773
+            [Container] 288x30  6:1774
+              TEXT: Birdscale Landlord.
+            [Background+Border] 288x211  6:1776
+              [HorizontalBorder] 258x32  6:1777
+                [Container] 154x21  6:1778
+                  TEXT: My land · 4.2 ac
+                [Container] 62x21  6:1780
+                  TEXT: EN | த
+              [Overlay+Border] 258x64  6:1782
+                [Container] 236x15  6:1783
+                  TEXT: Geofence alert · 06:42
+                TEXT: Movement at the north boundary.
+            TEXT: Explore Landlord →
+        [Link:margin] 288x435  6:1787
+          [Link] 288x292  6:1788
+            [Container] 288x29  6:1789
+              TEXT: Carbon projects.
+            [Background+Border] 288x215  6:1791
+              [HorizontalBorder] 258x32  6:1792
+                [Container] 58x21  6:1793
+                  TEXT: ● dMRV
+                [Container] 96x21  6:1795
+                  TEXT: 4/4 checks
+              [Container] 258x72  6:1797
+                TEXT: › Baseline captured › Removal mapped › Evidence pack ready
+            TEXT: Carbon projects →
+        [Link:margin] 288x331  6:1800
+          [Link] 288x296  6:1801
+            [Container] 288x29  6:1802
+              TEXT: Expert services.
+            [Background+Border] 288x219  6:1804
+              [HorizontalBorder] 258x32  6:1805
+                [Container] 164x21  6:1806
+                  TEXT: ● Request a quote
+              [Container] 258x48  6:1808
+                TEXT: Surveys · Drone ops · Assets and BIM · Environment
+            TEXT: Expert services →
+    [Footer] 1280x675  6:1811

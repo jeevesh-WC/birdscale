@@ -1,0 +1,30 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/2_fxnk36s8uq_.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/_next/static/chunks/0g25r4et8a2t-.js"
+c:"/_next/static/chunks/3y--nmiasknav.js"
+d:I[21887,["$b","$c"],"ContactForm"]
+e:I[97367,["$4"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$4"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$4"],"$14"]
+16:I[27201,["$4"],"IconMark"]
+:HL["/_next/static/chunks/02205fk6yh8h2.css","style"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section","0",{"className":"hero","children":[null,["$","div",null,{"className":"wrap hero-in","data-reveal":true,"children":[["$","p",null,{"className":"hero-eyebrow","children":"Contact us"}],["$","h1",null,{"children":["Tell us about",[["$","br",null,{}],["$","em",null,{"children":"the site."}]]]}],["$","p",null,{"className":"hero-body","children":"Two steps. The first one decides who reads this and how fast you hear back, and you see that before you send anything."}],null]}]]}],["$","$Ld","1",{"b":{"blockType":"contactForm","heading":"Fill up the form","lead":"Step one is about the site. Nothing here identifies you yet.","topics":[{"label":"Birdscale Build, construction monitoring"},{"label":"Birdscale Earth, land, water and forest"},{"label":"Birdscale Landlord, survey, geofence and alerts"},{"label":"Carbon projects"},{"label":"Expert services, survey, drone, BIM"},{"label":"General, I want to know what Birdscale does"},{"label":"Something else"}],"sectors":[{"label":"Infrastructure and construction"},{"label":"Real estate and land development"},{"label":"Agriculture and plantation"},{"label":"Water resources and irrigation"},{"label":"Forestry and carbon"},{"label":"Mining and quarrying"},{"label":"Energy and utilities"},{"label":"Government or PSU"},{"label":"Individual landowner"},{"label":"Other"}],"rail":[{"title":"Get in touch","rows":[{"key":"Sales","value":"sales@birdscale.com","note":"Build, Landlord, Carbon and services."},{"key":"Earth","value":"earth@birdscale.com","note":"Lakes, land, forest and flood modules."},{"key":"Phone and WhatsApp","value":"[number to confirm]","note":"Fastest for landowners. English or Tamil."}]},{"title":"Our offices","rows":[{"key":"Coimbatore","value":"[street address to confirm]","note":"Coimbatore, Tamil Nadu"},{"key":"Chennai","value":"[street address to confirm]","note":"Chennai, Tamil Nadu"},{"key":"Where we fly","value":"Anywhere in India","note":"DGCA-certified teams deploy nationally."}]},{"title":"What to expect","rows":[{"value":"A reply within one working day","note":"From the team that owns that product, not a shared inbox."},{"value":"A 30 minute call","note":"You show us the site, we say what we would capture and how often."},{"value":"An honest read on fit","note":"If it is not something we do well, we say so on that call."}]}]}}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/02205fk6yh8h2.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3y--nmiasknav.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"contact","s":["resources","style-guide"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(frontend)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact us · Birdscale · Birdscale"}],["$","meta","1",{"name":"description","content":"Tell us about the site. Two steps, and you see who reads it before you send anything."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.348xk9emufyhe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"a":"$@18","u":"$@19","b":"o8MvxR1TFo2lMce6sVMBV"}
+10:null
+19:true
+9:300
+9:C
+18:0
+7:"$undefined"
+17:"$undefined"
+11:"$undefined"

@@ -1,0 +1,499 @@
+[Homepage] 1280x7753  6:229
+  [Frame 30] 1280x7753  6:230
+    [Frame 29] 1280x875  6:231
+      [Frame 6] 1280x111  6:234
+        [HorizontalBorder] 1280x38  6:235
+          [Mask Group] 358x37  6:236
+          [Mask Group] 358x37  6:239
+          [Link] 504x21  6:242
+            TEXT: The Periyanayagi Amman Lake dashboard is live: restoration tracked acre by acre. See it ›
+        [Header - HEADER] 1280x73  6:244
+          [Container] 1280x40  6:245
+            [Link - Birdscale home:margin] 162x18  6:246
+              [Link - Birdscale home] 142x18  6:247
+                [SVG] 32x18  6:248
+                [Container] 101x16  6:250
+                  TEXT: BIRDSCALE
+            [List] 570x40  6:252
+              [Item] 81x40  6:253
+                [Button] 81x40  6:254
+                  TEXT: Products
+                  [SVG] 9x9  6:256
+              [Item] 86x40  6:258
+                [Button] 86x40  6:259
+                  TEXT: Industries
+                  [SVG] 9x9  6:261
+              [Item] 125x40  6:263
+                [Button] 125x40  6:264
+                  TEXT: Carbon projects
+                  [SVG] 9x9  6:266
+              [Item] 119x40  6:268
+                [Button] 119x40  6:269
+                  TEXT: Expert services
+                  [SVG] 9x9  6:271
+              [Item] 69x40  6:273
+                [Button] 69x40  6:274
+                  TEXT: Pricing
+                  [SVG] 9x9  6:276
+              [Item] 90x40  6:278
+                [Button] 90x40  6:279
+                  TEXT: Resources
+                  [SVG] 9x9  6:281
+            [Container] 328x37  6:283
+              [Link] 114x37  6:284
+                TEXT: For landowners
+              [Link] 66x34  6:286
+                TEXT: Login
+              [Link] 132x34  6:288
+                TEXT: Request a demo
+      [Frame 54] 646x376  6:290
+        [Frame 53] 646x264  6:291
+          [Container] 380x15  6:292
+            TEXT: Birdscale Intelligence · From orbit to the ground
+          [Heading 1] 646x138  6:295
+            TEXT: Know the true state of every
+            [Mispelled] 574x69  6:297
+              TEXT: site, and what to do next.
+          TEXT: Satellites, drones, 360° cameras and LiDAR, from 700 km up to ground level, turned into decisions by Build AI for construction and Earth AI for 
+        [Frame 52] 377x40  6:300
+          [Link] 166x40  6:301
+            TEXT: Request a demo
+          [Link] 195x40  6:303
+            TEXT: See a sample report
+      [Frame 56] 1280x241  6:305
+        [Ordered List - How Birdscale Intelligence works] 1280x145  6:306
+          [Item:margin] 300x144  6:307
+            [Item] 280x144  6:308
+              TEXT: 01 · Data in
+              [Container] 259x34  6:310
+                TEXT: Every sensor
+              [Container] 259x42  6:312
+                TEXT: Drone, satellite, 360°, LiDAR, thermal, field data or your own.
+          [Item:margin] 300x144  6:314
+            [Item] 280x144  6:315
+              TEXT: 02 · ML models
+              [Container] 259x34  6:317
+                TEXT: Models that see
+              [Container] 259x42  6:319
+                TEXT: Detection, change, pattern and trend models.
+          [Item:margin] 300x144  6:321
+            [Item] 280x144  6:322
+              TEXT: 03 · Vector data
+              [Container] 259x34  6:324
+                TEXT: Pixels to facts
+              [Container] 259x42  6:326
+                TEXT: Boundaries, objects, areas, volumes, change over time.
+          [Item:margin] 300x144  6:328
+            [Item] 280x144  6:329
+              TEXT: 04 · Decisions
+              [Container] 260x34  6:331
+                TEXT: AI that decides
+              [Container] 260x42  6:333
+                TEXT: Build AI for construction, Earth AI for Earth systems.
+        [Container] 1280x96  6:335
+          [Container] 139x52  6:336
+            TEXT: Trusted by
+            [Container] 139x29  6:338
+              TEXT: 22 customers
+          [Selected customers] 1021x17  6:340
+            TEXT: L&amp;T
+            TEXT: Zoho Corporation
+            TEXT: Tata Projects
+            TEXT: Capgemini
+            TEXT: Adani Green Energy
+            TEXT: Assystem
+            TEXT: TVS
+            TEXT: Greater Chennai Corporation
+            TEXT: TWAD Board
+            TEXT: World Bank
+    [Section - 2b TWO WAYS TO WORK WITH BIRDSCALE] 1280x704  6:351
+      [Heading 2] 1200x48  6:352
+        TEXT: Use our platform, hire our team, or both.
+        TEXT: Birdscale software turns site data into decisions; Birdscale experts capture that data when you need them
+      [Container] 1200x500  6:355
+        [Background+Border] 592x500  6:356
+          [Heading 3] 526x76  6:358
+            TEXT: Birdscale Intelligence. Three products on one platform.
+          [List] 526x268  6:360
+            [Item → Link] 526x67  6:361
+              [Frame 159] 135x23  6:362
+                TEXT: Birdscale Build
+              TEXT: Construction monitoring · Build 360 · Build Safe · Build AI
+              [fi_2985150] 16x16  6:365
+            [Item → Link] 526x67  6:367
+              [Frame 158] 135x23  6:368
+                TEXT: Birdscale Earth
+              TEXT: Restore · Forest · Waste · Flood · Land · Watch · dMRV
+              [fi_2985150] 16x16  6:371
+            [Item → Link] 526x67  6:373
+              [Frame 157] 135x23  6:374
+                TEXT: Birdscale Landlord
+              TEXT: Survey, geofence and alerts for landowners, EN | தமிழ்
+              [fi_2985150] 16x16  6:377
+            [Item → Link] 526x67  6:379
+              [Frame 156] 135x23  6:380
+                TEXT: Carbon projects
+              TEXT: Restoration, biochar, regenerative agriculture and rice, by dMRV
+              [fi_2985150] 16x16  6:383
+          [Container] 301x40  6:385
+            [Link] 163x40  6:386
+              TEXT: Request a demo
+            [Link] 128x40  6:388
+              TEXT: See pricing
+        [Background+Border] 592x500  6:391
+          [Heading 3] 526x76  6:393
+            TEXT: Data and expertise, when you need them.
+          [List] 526x276  6:395
+            [Item → Link] 526x71  6:396
+              [Container] 170x46  6:397
+                TEXT: Surveys and remote sensing
+              [Container] 321x42  6:399
+                TEXT: Drone, satellite, LiDAR, bathymetric, GPR, thermal
+              [fi_2985150] 16x16  6:401
+            [Item → Link] 526x67  6:403
+              [Container] 170x23  6:404
+                TEXT: Drone operations
+              [Container] 321x42  6:406
+                TEXT: Pilots, drone-in-a-box, DGCA permissions, training
+              [fi_2985150] 16x16  6:408
+            [Item → Link] 526x67  6:410
+              [Container] 170x23  6:411
+                TEXT: Assets and BIM
+              [Container] 321x42  6:413
+                TEXT: Scan-to-BIM, as-builts, digital twins, GIS
+              [fi_2985150] 16x16  6:415
+            [Item → Link] 526x71  6:417
+              [Container] 170x46  6:418
+                TEXT: Environment and climate
+              [Container] 321x42  6:420
+                TEXT: EIA, monitoring, biodiversity, dMRV, ESG
+              [fi_2985150] 16x16  6:422
+          [Container] 352x40  6:424
+            [Link] 163x40  6:425
+              TEXT: Request a quote
+            [Link] 179x40  6:427
+              TEXT: All Expert services
+      [Border] 1200x76  6:430
+        [Frame 160] 901x36  6:431
+          [Frame 155] 195x29  6:432
+            TEXT: How they connect
+          TEXT: Services are optional. Run Build or Earth on your own data or another vendor’s capture, or let our team fly, scan and survey for you.
+        [Link] 130x36  6:435
+          TEXT: How it works
+    [Frame 55] 1216x535  6:437
+      [Container] 1216x48  6:438
+        [Heading 3] 452x48  6:439
+          TEXT: Capture at every altitude.
+        [Container] 460x38  6:441
+          TEXT: One team, six ways to see your site. Every capture lands in the same Birdscale dashboard or app.
+      [Capture at every altitude] 1216x447  6:443
+        [Container] 1216x218  6:444
+          [Background+Border] 243x218  6:445
+            [Margin] 213x32  6:447
+              [Container] 213x26  6:448
+                TEXT: 700 km
+            [Container] 213x17  6:450
+              TEXT: Satellite
+          [Background+Border] 647x218  6:452
+            [Margin] 617x32  6:454
+              [Container] 617x26  6:455
+                TEXT: 120 m
+            [Container] 617x17  6:457
+              TEXT: Drone
+          [Background+Border] 302x218  6:459
+            [Margin] 272x32  6:461
+              [Container] 272x26  6:462
+                TEXT: 80 m
+            [Container] 272x17  6:464
+              TEXT: LiDAR · thermal
+        [Container] 1216x218  6:466
+          [Background+Border] 297x218  6:467
+            [Margin] 267x32  6:469
+              [Container] 267x26  6:470
+                TEXT: 1.6 m
+            [Container] 267x17  6:472
+              TEXT: 360° camera
+          [Background+Border] 320x218  6:474
+            [Margin] 290x32  6:476
+              [Container] 290x26  6:477
+                TEXT: 0 m
+            [Container] 290x17  6:479
+              TEXT: Field data
+          [Background+Border] 575x218  6:481
+            [Margin] 545x32  6:483
+              [Container] 545x26  6:484
+                TEXT: Any
+            [Container] 545x17  6:486
+              TEXT: Your own files
+    [Frame 27] 1200x588  6:488
+      [Heading 2] 1200x48  6:489
+        TEXT: Where is your site?
+        TEXT: Pick the kind of project or land you look after, and see what Birdscale does there.
+      [Container] 1200x500  6:492
+        [Frame 166] 260x463  6:493
+          [Item → Button] 260x74  6:494
+            TEXT: Villa and homes
+            TEXT: Build 360
+          [Item → Button] 260x93  6:497
+            TEXT: Highway, metro and apartment towers
+            TEXT: Build Safe
+          [Item → Button] 260x74  6:500
+            TEXT: Data centre and factory
+            TEXT: Build AI
+          [Item → Button] 260x74  6:503
+            [Container] 243x19  6:504
+              TEXT: City and landfill
+            TEXT: Earth Waste and Earth Flood
+          [Item → Button] 260x74  6:507
+            TEXT: Lake and degraded land
+            TEXT: Earth Restore
+          [Item → Button] 260x74  6:510
+            TEXT: Farmland
+            TEXT: Carbon projects
+        [Background+Border] 492x500  6:513
+        [Aside] 400x500  6:515
+          [HorizontalBorder] 398x37  6:516
+            [Container] 89x12  6:517
+              TEXT: zone / build-safe
+            [Container] 10x12  6:519
+              TEXT: ⋯
+          [Container] 398x462  6:521
+            [Background] 261x40  6:522
+              TEXT: I run a highway package. What do I get?
+            [Frame 162] 366x293  6:524
+              [Frame 161] 366x121  6:525
+                [Heading 3] 366x62  6:526
+                  TEXT: Highway, metro and apartment towers
+                [Container] 366x46  6:528
+                  TEXT: Measured progress your engineer, client and authority will accept.
+              [Descriptions] 366x158  6:530
+                [Frame 163] 366x60  6:531
+                  TEXT: You get
+                  [Details] 266x60  6:533
+                    TEXT: Everything in Build 360, plus safety and quality detection
+                [Frame 164] 366x39  6:535
+                  [Term] 100x39  6:536
+                    TEXT: Buyers
+                  [Details] 266x39  6:538
+                    TEXT: EPCs, developers, concessionaires
+                [Frame 165] 366x39  6:540
+                  [Term] 100x39  6:541
+                    TEXT: Opens
+                  [Details] 266x39  6:543
+                    TEXT: /build/progress
+            [Container] 366x34  6:545
+              [Link] 118x34  6:546
+                TEXT: Start a pilot
+              [Link] 223x34  6:548
+                TEXT: Download a sample report
+    [Frame 26] 1216x646  6:550
+      [Heading 2] 1200x48  6:551
+        TEXT: Real outputs, not renders.
+        TEXT: Click through a Build Safe monthly report and the live lake dashboard. No form.
+      [Background+Border] 1216x558  6:554
+        [HorizontalBorder] 1214x48  6:555
+          [Frame 167] 480x47  6:556
+            [Link] 72x47  6:557
+              TEXT: Overview
+            [Link] 126x47  6:559
+              TEXT: Progress vs plan
+            [Link] 77x47  6:561
+              TEXT: Quantities
+            [Link] 49x47  6:563
+              TEXT: Safety
+            [Link] 92x47  6:565
+              TEXT: Report pack
+          TEXT: app.birdscale.* / build / highway-package-3 / october
+        [Tabpanel] 1214x492  6:568
+          [Background+Border] 1178x280  6:569
+            [Container] 1148x17  6:571
+              TEXT: drone orthomosaic
+            [Border] 282x106  6:574
+              TEXT: Ch 14–17 km · 9 days behind
+            [Border] 259x84  6:576
+              TEXT: Ch 08–11 km · on plan
+            TEXT: Highway package 3 · October · 120 m · annotation boxes are live overlays from Build AI
+          [Border] 1178x123  6:579
+            [VerticalBorder] 294x121  6:580
+              TEXT: 62.4%
+              [Container] 257x21  6:582
+                TEXT: Physical progress
+            [VerticalBorder] 294x121  6:584
+              TEXT: 48,210 m³
+              [Container] 257x21  6:586
+                TEXT: Earthwork this month
+            [VerticalBorder] 294x121  6:588
+              TEXT: 7
+              [Container] 257x21  6:590
+                TEXT: Safety alerts
+            [Container] 293x121  6:592
+              TEXT: +18 days
+              [Container] 257x21  6:594
+                TEXT: Forecast finish
+          [Container] 1178x21  6:596
+            TEXT: Illustrative data for the design. Replace with an anonymised real report.
+    [Frame 31] 1280x905  6:598
+      [Mark] 1200x70  6:599
+        TEXT: Invasive removal
+        TEXT: Native planting at Periyanayagi Amman Lake, and tracked acre by acre.
+      [HorizontalBorder] 1200x610  6:602
+        [List] 260x184  6:603
+          [Item] 260x20  6:604
+            TEXT: Lake overview
+          [Item] 260x21  6:607
+            TEXT: Area cleared
+          [Item] 260x21  6:609
+            TEXT: Lake bank
+          [Item] 260x21  6:611
+            TEXT: Invasive species
+          [Item] 260x21  6:613
+            TEXT: dMRV report
+        [Container] 908x608  6:615
+          [Container] 908x320  6:616
+            [Background+Border] 448x320  6:617
+              [Container] 418x17  6:618
+                TEXT: Image placeholder · before
+              TEXT: Periyanayagi Amman Lake · baseline drone capture · same angle as “now” · 16:10
+            [Background+Border] 448x320  6:623
+              [Container] 418x17  6:624
+                TEXT: Image placeholder · now
+              TEXT: Periyanayagi Amman Lake · latest drone capture · same angle as “before” · 16:10
+          [How the record is made] 908x12  6:629
+            TEXT: Drone capture monthly
+            TEXT: Earth AI regrowth alerts
+            TEXT: dMRV report funder, auditor, government
+          [HorizontalBorder] 908x113  6:633
+            [VerticalBorder] 227x111  6:634
+              TEXT: 383.13
+              TEXT: Acres under restoration
+            [VerticalBorder] 227x111  6:637
+              TEXT: 28.97
+              TEXT: Acres cleared, verified by drone
+            [VerticalBorder] 227x111  6:640
+              TEXT: 7.56%
+              TEXT: Lake progress
+            [Container] 226x111  6:643
+              TEXT: 36.77%
+              TEXT: Lake bank progress
+          TEXT: CSR teams, funders and government partners see the same live record: geo- tagged, time-stamped and ready for audit.
+          [Frame 32] 410x48  6:647
+            [Link] 187x48  6:648
+              TEXT: Fund a programme
+            [Link] 213x48  6:650
+              TEXT: See the live dashboard
+    [Frame 50] 1200x751  6:652
+      [Frame 49] 1200x48  6:653
+        TEXT: Carbon credits, measured from day one.
+        TEXT: Run with Invasive AI and cyber-physical removal machines, and verified by dMRV from the baseline on.
+      [Frame 45] 1200x458  6:656
+        [Tablist - Carbon paths] 641x40  6:657
+          [Tab] 99x38  6:658
+            TEXT: Restoration
+          [Tab] 75x38  6:660
+            TEXT: Biochar
+          [Tab] 231x38  6:662
+            TEXT: Regenerative agriculture and rice
+          [Tab] 234x38  6:664
+            TEXT: For landowners, investors, buyers
+        [Border] 1200x350  6:666
+          [Container] 479x351  6:667
+            [Frame 48] 421x293  6:668
+              [Frame 47] 421x213  6:669
+                [Frame 46] 421x128  6:670
+                  [Container] 421x15  6:671
+                    TEXT: Restoration and invasive removal
+                  TEXT: Lantana, Prosopis and more, removed and replaced with native cover.
+                TEXT: Invasive AI maps every patch; removal machines clear it; drones measure the change.
+              [Link] 129x40  6:676
+                TEXT: Learn more
+          [Background+VerticalBorder] 720x350  6:678
+            [Container] 690x17  6:680
+              TEXT: removal machine clearing Prosopis
+            [Container] 690x17  6:682
+              TEXT: Field photo · eye level · 4:3
+        [Container] 1200x68  6:684
+          [Container] 734x19  6:685
+            TEXT: Designed to align with: CSI Global Artisan C-Sink · Puro.earth · India CCTS (status shown per project)
+          [Container] 366x40  6:687
+            [Link] 149x40  6:688
+              TEXT: Start a project
+            [Link] 207x40  6:690
+              TEXT: About Carbon projects
+      [Frame 44] 1200x165  6:692
+        [Frame 38] 1200x165  6:693
+          [Frame 35] 274x162  6:694
+            [Frame 43] 189x73  6:695
+              TEXT: Build Safe · Highway
+              [Container] 189x40  6:697
+                TEXT: [X] days
+            TEXT: Delay flagged before the schedule showed it.
+          [Frame 34] 274x162  6:701
+            [Frame 42] 189x73  6:702
+              TEXT: Earth Restore · Lake
+              [Container] 189x40  6:704
+                TEXT: 28.97 ac
+            TEXT: Cleared and verified at Periyanayagi Amman Lake.
+          [Frame 36] 274x162  6:708
+            [Frame 41] 189x73  6:709
+              TEXT: Carbon projects
+              [Container] 189x40  6:711
+                TEXT: [X] t
+            TEXT: Biochar produced from removed invasive biomass.
+          [Frame 37] 274x165  6:715
+            [Frame 40] 274x73  6:716
+              TEXT: Landlord · Landowner story
+              [Container] 274x40  6:718
+                TEXT: [X] ac
+            TEXT: Watched from abroad; an encroachment caught early.
+    [Section - 9 WHY BIRDSCALE (mint dither)] 1280x474  6:721
+      [Mask Group] 768x474  6:722
+      [Container] 1280x394  6:725
+        [Frame 168] 1200x110  6:726
+          TEXT: Measured, not reported.
+          [Frame 173] 598x110  6:728
+            TEXT: Every number on a Birdscale report comes from a sensor, a model and a record you can open, and every price is published.
+            [Link] 136x40  6:730
+              TEXT: View pricing
+        [Container] 1200x260  6:732
+          [Overlay] 291x260  6:733
+            [SVG] 44x44  6:734
+            [Frame 172] 241x138  6:749
+              TEXT: Every sensor, one platform
+              TEXT: Drone, satellite, 360° and LiDAR on one dashboard or app.
+          [Overlay] 291x260  6:752
+            [SVG] 44x44  6:753
+            [Frame 171] 241x129  6:766
+              TEXT: Models that see, AI that decides
+              TEXT: ML models turn pixels into boundaries, areas and volumes.
+          [Overlay] 291x260  6:769
+            [SVG] 44x44  6:770
+            [Frame 170] 241x125  6:777
+              TEXT: Published prices
+              TEXT: Build plans, Earth packages and Landlord prices by acre, each
+          [Overlay] 291x260  6:780
+            [SVG] 44x44  6:781
+            [Frame 169] 241x129  6:791
+              TEXT: Expert services when you need them
+              TEXT: Surveys, drone operations, BIM and environmental work.
+    [Container] 1200x340  6:794
+      [Heading 2] 1200x48  6:795
+        TEXT: Guides and sample reports.
+        [Link] 157x40  6:797
+          TEXT: Visit Resources
+      [Container] 1200x260  6:799
+        [Overlay] 392x260  6:800
+          [SVG] 56x56  6:801
+          [Frame 172] 342x109  6:816
+            TEXT: NHAI monthly drone records: what contractors must submit
+            TEXT: A checklist for highway project teams.
+        [Overlay] 392x260  6:819
+          [SVG] 56x56  6:820
+          [Frame 171] 342x97  6:833
+            TEXT: Build Safe monthly report
+            TEXT: Progress, quantities, safety and the report pack, anonymised.
+        [Overlay] 392x260  6:836
+          [SVG] 56x56  6:837
+          [Frame 170] 342x104  6:844
+            TEXT: Protecting your land from encroachment
+            TEXT: In English and Tamil.
+    [Footer] 1280x675  6:847

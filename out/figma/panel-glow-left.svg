@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1100.51" height="599.641" viewBox="0 0 1100.51 599.641" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Ellipse 1" opacity="0.8" filter="url(#filter0_fn_0_7)">
+<ellipse cx="550.253" cy="299.821" rx="429.474" ry="179.041" fill="#3FE0A0" fill-opacity="0.2"/>
+</g>
+<defs>
+<filter id="filter0_fn_0_7" x="0" y="0" width="1100.51" height="599.641" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="60.3897" result="effect1_foregroundBlur_0_7"/>
+<feTurbulence type="fractalNoise" baseFrequency="1.6559112071990967 1.6559112071990967" stitchTiles="stitch" numOctaves="3" result="noise" seed="8723" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="effect1_foregroundBlur_0_7" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(22, 22, 22, 0.25)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect2_noise_0_7">
+<feMergeNode in="effect1_foregroundBlur_0_7" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+</defs>
+</svg>

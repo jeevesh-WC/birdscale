@@ -1,0 +1,525 @@
+[Earth Overview] 1280x7668  6:1812
+  [Background+HorizontalBorder] 1280x49  6:1814
+    [Mask Group] 358x48  6:1815
+    [Mask Group] 358x48  6:1818
+    [Link] 579x32  6:1821
+      TEXT: The Periyanayagi Amman Lake dashboard is live: restoration tracked acre by acre. See it ›
+  [Frame 132] 1280x7499  6:1823
+    [Section - 1 HERO + FULL-BLEED PRODUCT VISUAL] 1280x1098  6:1824
+      [Container] 1280x116  6:1825
+        [Container] 1200x116  6:1826
+          [Container] 774x116  6:1827
+            TEXT: Restoration you can prove, acre by acre.
+            [Container] 774x51  6:1829
+              TEXT: Seven modules measure lakes, land, forests, waste and flood risk. Earth AI tells you what to do next. Funders, auditors and government partners 
+          [Frame 52] 345x40  6:1831
+            [Link] 150x40  6:1832
+              TEXT: Request a demo
+            [Link] 179x40  6:1834
+              TEXT: See a sample report
+      [Frame 130] 1280x890  6:1836
+        [How the product connects] 1200x470  6:1837
+          [Background+Border] 300x228  6:1838
+            [HorizontalBorder] 298x30  6:1839
+              [Margin] 239x11  6:1843
+                [Container] 145x11  6:1844
+                  TEXT: app.birdscale.* / earth
+            [Container] 298x196  6:1846
+              [Container] 270x86  6:1847
+                [Border] 131x86  6:1848
+                  [Container] 109x13  6:1849
+                    TEXT: Area cleared
+                  [Container] 109x26  6:1851
+                    TEXT: 28.97 ac
+                  TEXT: Small → of 383.13
+                [Border] 131x86  6:1854
+                  [Container] 109x13  6:1855
+                    TEXT: Lake bank
+                  [Container] 109x26  6:1857
+                    TEXT: 36.77%
+                  TEXT: Small → progress
+              [Container] 270x72  6:1860
+          [Border] 730x247  6:1994
+            [Background] 300x104  6:1995
+              [Container] 264x21  6:1996
+                TEXT: Birdscale Earth
+              TEXT: Restore · Forest · Waste · Flood · Land
+              TEXT: · Watch · dMRV
+            [Background] 247x13  6:2000
+              TEXT: Periyanayagi Amman Lake · 383.13 ac
+            [Container] 684x68  6:2002
+              [Background+Border] 219x68  6:2004
+                [Container] 189x21  6:2005
+                  TEXT: Satellite
+                [Container] 189x15  6:2007
+                  TEXT: baseline · history
+                  [Emphasis] 9x15  6:2009
+                    TEXT: ✓
+              [Background+Border] 219x68  6:2011
+                [Container] 189x21  6:2012
+                  TEXT: Drone capture
+                [Container] 189x15  6:2014
+                  TEXT: monthly · same angle
+                  [Emphasis] 9x15  6:2016
+                    TEXT: ✓
+              [Background+Border] 219x68  6:2018
+                [Container] 189x21  6:2019
+                  TEXT: Field data
+                [Container] 189x15  6:2021
+                  TEXT: geo-tagged
+                  [Emphasis] 9x15  6:2023
+                    TEXT: ✓
+          [Paragraph+Background+Border+OverlayBlur] 270x83  6:2026
+            TEXT: Earth AI decision
+            TEXT: Prosopis regrowth on the north bank. Schedule a second removal pass.
+        [Container] 1200x396  6:2029
+          [Figure] 588x396  6:2030
+            [Container] 184x87  6:2031
+              [Emphasis] 184x21  6:2032
+                TEXT: The lake from the air
+              TEXT: The whole tank in one frame, flown the same way each cycle
+            [Figcaption] 586x33  6:2035
+              TEXT: Real capture · cleared for use
+          [Figure] 282x186  6:2038
+            [Container] 184x67  6:2039
+              [Emphasis] 184x21  6:2040
+                TEXT: The shoreline
+              TEXT: Where water meets bund and crop
+            [Figcaption] 280x33  6:2043
+              TEXT: Real capture
+          [Figure] 282x186  6:2046
+            [Container] 185x67  6:2047
+              [Emphasis] 185x21  6:2048
+                TEXT: A ground reading
+              TEXT: The field team verifying an acre
+            [Figcaption] 280x33  6:2051
+              TEXT: Real capture
+          [Figure] 588x186  6:2054
+            [Container] 184x67  6:2055
+              [Emphasis] 184x21  6:2056
+                TEXT: The cleared block
+              TEXT: Invasive growth gone, waterline visible behind
+            [Figcaption] 586x33  6:2059
+              TEXT: Real capture
+    [Section] 1280x2246  6:2062
+      TEXT: A capture does not produce a report. It produces a record, and the record is what a funder will accept.
+      [Frame 179] 1200x2160  6:2064
+        [Article] 1200x427  6:2065
+          [Container] 449x194  6:2066
+            [Heading 3] 449x39  6:2067
+              TEXT: We fly the baseline
+            TEXT: Before anything is cleared, desilted or planted.
+            [List] 449x90  6:2070
+              [Item] 449x21  6:2071
+                TEXT: The full site, at a fixed heading
+              [Item] 449x21  6:2074
+                TEXT: Water extent, canopy and bare ground
+              [Item] 449x21  6:2077
+                TEXT: Dated and held, unedited
+          [Container] 727x341  6:2080
+            [Figure] 422x316  6:2081
+              [Background+Border] 422x316  6:2082
+                [Container] 102x34  6:2083
+                  TEXT: The tank before any work started
+            [Figure] 281x306  6:2086
+              [Background+Border] 281x281  6:2087
+                [Container] 96x34  6:2088
+                  TEXT: Invasive growth at head height
+              [Figcaption] 281x16  6:2091
+        [Article] 1200x446  6:2092
+          [Container] 727x341  6:2093
+            [Figure] 422x341  6:2094
+              [Background+Border] 422x316  6:2095
+                [Container] 109x34  6:2096
+                  TEXT: Classified layers over the site
+              [Figcaption] 422x16  6:2099
+            [Figure] 281x306  6:2100
+              [Background+Border] 281x281  6:2101
+                [Container] 109x34  6:2102
+                  TEXT: The model reading a shoreline
+              [Figcaption] 281x16  6:2105
+          [Container] 449x194  6:2106
+            [Heading 3] 449x39  6:2107
+              TEXT: The models read the land
+            [Container] 365x38  6:2109
+              TEXT: Water, canopy, waste, encroachment, flood lines.
+            [List] 449x90  6:2111
+              [Item] 449x21  6:2112
+                TEXT: Seven modules, run singly or together
+              [Item] 449x21  6:2115
+                TEXT: Trained on Indian land and water
+              [Item] 449x21  6:2118
+                TEXT: Compared against the dated baseline
+        [Article] 1200x446  6:2121
+          [Container] 449x194  6:2122
+            [Heading 3] 449x39  6:2123
+              TEXT: Change is measured acre by acre
+            [Container] 365x38  6:2125
+              TEXT: Against the baseline, not against last year’s photograph.
+            [List] 449x90  6:2127
+              [Item] 449x21  6:2128
+                TEXT: Acre-by-acre change, verified each cycle
+              [Item] 449x21  6:2131
+                TEXT: Water extent, canopy cover, cleared area
+              [Item] 449x21  6:2134
+                TEXT: Regrowth and encroachment between cycles
+          [Container] 727x341  6:2137
+            [Figure] 422x341  6:2138
+              [Background+Border] 422x316  6:2139
+                [Container] 144x51  6:2140
+                  TEXT: Acre-by-acre change against baseline
+              [Figcaption] 422x16  6:2143
+            [Figure] 281x306  6:2144
+              [Background+Border] 281x281  6:2145
+                [Container] 102x34  6:2146
+                  TEXT: The shoreline that produced it
+              [Figcaption] 281x16  6:2149
+        [Article] 1200x446  6:2150
+          [Container] 727x341  6:2151
+            [Figure] 422x341  6:2152
+              [Background+Border] 422x316  6:2153
+                [Container] 77x34  6:2154
+                  TEXT: The pack, pages fanned
+              [Figcaption] 422x16  6:2157
+            [Figure] 281x306  6:2158
+              [Background+Border] 281x281  6:2159
+                [Container] 64x34  6:2160
+                  TEXT: Acre table by cycle
+              [Figcaption] 281x16  6:2163
+          [Container] 449x194  6:2164
+            [Heading 3] 449x39  6:2165
+              TEXT: The evidence pack is built
+            [Container] 365x38  6:2167
+              TEXT: What a funder, auditor or government partner will accept.
+            [List] 449x90  6:2169
+              [Item] 449x21  6:2170
+                TEXT: Reports built for funders and auditors
+              [Item] 449x21  6:2173
+                TEXT: dMRV evidence from the baseline onward
+              [Item] 449x21  6:2176
+                TEXT: The captures behind every number
+        [Article] 1200x394  6:2179
+          [Container] 449x194  6:2180
+            [Heading 3] 449x39  6:2181
+              TEXT: The next cycle proves it held
+            [Container] 365x38  6:2183
+              TEXT: Restoration that reverses shows up, and so does restoration that holds.
+            [List] 449x90  6:2185
+              [Item] 449x21  6:2186
+                TEXT: Alerts between scheduled cycles
+              [Item] 449x21  6:2189
+                TEXT: Reversal visible as quickly as progress
+              [Item] 449x21  6:2192
+                TEXT: The same basis, cycle after cycle
+          [Container] 727x341  6:2195
+            [Figure] 422x341  6:2196
+              [Background+Border] 422x316  6:2197
+                [Container] 122x34  6:2198
+                  TEXT: The same shoreline, cycles apart
+              [Figcaption] 422x16  6:2201
+            [Figure] 281x306  6:2202
+              [Background+Border] 281x281  6:2203
+                [Container] 109x34  6:2204
+                  TEXT: Field team verifying a claim
+              [Figcaption] 281x16  6:2207
+    [Section] 1280x782  6:2208
+      [Container] 1280x702  6:2209
+        [Container] 1200x80  6:2210
+          TEXT: Seven modules, one record.
+          TEXT: Each module is the same machine pointed at a different problem. They share one capture, one baseline and one evidence chain, so a lake project a
+        [Container] 1200x590  6:2213
+          [Tablist - Earth modules] 300x355  6:2214
+            [Item → Tab] 300x51  6:2215
+              TEXT: Earth Lake
+            [Item → Tab] 300x51  6:2218
+              TEXT: Earth Land
+            [Item → Tab] 300x51  6:2220
+              TEXT: Earth Forest
+            [Item → Tab] 300x51  6:2222
+              TEXT: Earth Waste
+            [Item → Tab] 300x51  6:2224
+              TEXT: Earth Flood
+            [Item → Tab] 300x51  6:2226
+              TEXT: Earth Watch
+            [Item → Tab] 300x51  6:2228
+              TEXT: Earth dMRV
+          [Frame 131] 836x590  6:2230
+            [Background+Border] 836x444  6:2231
+              [Tabpanel] 738x330  6:2232
+                [Background] 91x13  6:2233
+                  TEXT: Earth Lake
+                [Container] 680x262  6:2235
+                  [Border] 176x262  6:2236
+                    [Margin] 138x119  6:2237
+                      [Background] 138x107  6:2238
+                        [Paragraph] 110x34  6:2239
+                          TEXT: Drone
+                          TEXT: photogrammetry
+                        [Margin] 110x38  6:2242
+                          [Container] 110x33  6:2243
+                            TEXT: RGB · repeat plan
+                    [Background] 138x91  6:2245
+                      [Paragraph] 110x36  6:2246
+                        TEXT: Bathymetric
+                        TEXT: survey
+                      [Margin] 110x22  6:2249
+                        [Container] 110x17  6:2250
+                          TEXT: depth soundings
+                    [Background] 65x12  6:2252
+                      TEXT: Capture
+                  [Container] 76x262  6:2254
+                    [Strikethrough] 68x1  6:2255
+                  [Border] 176x262  6:2256
+                    [Margin] 138x111  6:2257
+                      [Background] 138x99  6:2258
+                        [Container] 110x18  6:2259
+                          TEXT: Volume model
+                        [Margin] 110x22  6:2261
+                          [Container] 110x17  6:2262
+                            TEXT: spread × depth
+                    [Background] 138x99  6:2264
+                      [Container] 110x18  6:2265
+                        TEXT: Siltation delta
+                      [Margin] 110x22  6:2267
+                        [Container] 110x17  6:2268
+                          TEXT: vs. baseline
+                    [Background] 54x12  6:2270
+                      TEXT: Model
+                  [Container] 76x262  6:2272
+                    [Strikethrough] 68x1  6:2273
+                  [Border] 176x262  6:2274
+                    [Margin] 138x111  6:2275
+                      [Background+Border] 138x99  6:2276
+                        [Container] 108x18  6:2277
+                          TEXT: Storage curve
+                        [Margin] 108x22  6:2279
+                          [Container] 108x17  6:2280
+                            TEXT: per capture
+                    [Background+Border] 138x99  6:2282
+                      [Container] 108x18  6:2283
+                        TEXT: Desilting plan
+                      [Margin] 108x22  6:2285
+                        [Container] 108x17  6:2286
+                          TEXT: m³ · located
+                    [Background] 59x12  6:2288
+                      TEXT: Record
+            TEXT: Earth Lake measures spread, depth and siltation against month zero, so storage is a number you can defend rather than estimate.
+            [Link] 146x40  6:2291
+              TEXT: See the module
+    [Frame 135] 1200x746  6:2293
+      [Container] 860x57  6:2294
+        [Heading 2] 860x51  6:2295
+          TEXT: Where to look next.
+      [Frame 134] 1200x648  6:2297
+        [Overlay+Border] 1200x200  6:2298
+          [Link] 299x198  6:2299
+            [Container] 251x89  6:2300
+              [Frame 183] 251x89  6:2301
+                [Container] 251x24  6:2302
+                  TEXT: Periyanayagi Amman Lake
+                TEXT: The live dashboard, updated every cycle.
+            [Container] 251x26  6:2305
+              TEXT: Open the dashboard →
+          [Link] 299x198  6:2307
+            [Frame 182] 251x78  6:2308
+              TEXT: Sample reports
+              [Container] 251x38  6:2310
+                TEXT: What a funder actually receives at the end of a cycle.
+            [Container] 251x26  6:2312
+              TEXT: See a sample →
+          [Link] 299x198  6:2314
+            [Container] 251x99  6:2315
+              [Frame 181] 251x99  6:2316
+                [Container] 251x24  6:2317
+                  TEXT: Carbon projects
+                TEXT: Restoration, biochar and regenerative agriculture, on dMRV.
+            [Container] 251x26  6:2320
+              TEXT: Explore carbon →
+          [Link] 299x198  6:2322
+            [Container] 251x89  6:2323
+              [Frame 180] 251x89  6:2324
+                [Container] 251x24  6:2325
+                  TEXT: Expert services
+                TEXT: Capture only, if you already have a team.
+            [Container] 251x26  6:2328
+              TEXT: See services →
+        [Container] 1200x81  6:2330
+          [Container] 267x81  6:2331
+            [Container] 267x48  6:2332
+              TEXT: 383.13
+            [Container] 267x21  6:2334
+              TEXT: Acres under restoration
+          [Container] 267x81  6:2336
+            [Container] 267x48  6:2337
+              TEXT: 28.97
+            [Container] 267x21  6:2339
+              TEXT: Acres cleared so far
+          [Container] 267x81  6:2341
+            [Container] 267x48  6:2342
+              TEXT: 7.56%
+            [Container] 267x21  6:2344
+              TEXT: Lake progress
+          [Container] 267x81  6:2346
+            [Container] 267x48  6:2347
+              TEXT: 36.77%
+            [Container] 267x21  6:2349
+              TEXT: Bank progress
+        [Container] 1200x304  6:2351
+          [Figure] 387x289  6:2352
+            [Background+Border] 386x257  6:2353
+              [Container] 190x42  6:2354
+                TEXT: Shoreline before desilting, wide and flat
+            [Figcaption] 387x19  6:2356
+              TEXT: Baseline · real capture, dated
+          [Figure] 387x290  6:2358
+            [Background+Border] 386x258  6:2359
+              [Container] 198x63  6:2360
+                TEXT: The same shoreline this cycle, identical heading
+            [Figcaption] 387x19  6:2362
+              TEXT: Current · real capture, dated
+          [Figure] 387x289  6:2364
+            [Background+Border] 386x257  6:2365
+              [Container] 183x42  6:2366
+                TEXT: Field team taking a ground reading at the bund
+            [Figcaption] 387x19  6:2368
+              TEXT: Verification · real capture
+    [Frame 127] 1000x625  6:2370
+      TEXT: Your questions, answered
+      [Frame 125] 1000x537  6:2372
+        [Details] 1000x57  6:2373
+          [Slot → Summary] 1000x56  6:2374
+            TEXT: Do I need my own drones or pilots?
+            [Container] 9x23  6:2376
+              TEXT: ⌄
+        [Details] 1000x78  6:2378
+          [Slot → Summary] 1000x56  6:2379
+            TEXT: How often is my site captured?
+            [Container] 9x23  6:2381
+              TEXT: ⌄
+        [Details] 1000x78  6:2383
+          [Slot → Summary] 1000x56  6:2384
+            TEXT: Who handles drone permissions?
+            [Container] 9x23  6:2386
+              TEXT: ⌄
+        [Details] 1000x78  6:2388
+          [Slot → Summary] 1000x56  6:2389
+            TEXT: How accurate are the volumes?
+            [Container] 9x23  6:2391
+              TEXT: ⌄
+        [Details] 1000x78  6:2393
+          [Slot → Summary] 1000x56  6:2394
+            TEXT: Which plan do I need?
+            [Container] 9x23  6:2396
+              TEXT: ⌄
+        [Details] 1000x78  6:2398
+          [Slot → Summary] 1000x56  6:2399
+            TEXT: Who owns the data?
+            [Container] 9x23  6:2401
+              TEXT: ⌄
+        [Details] 1000x78  6:2403
+          [Slot → Summary] 1000x56  6:2404
+            TEXT: Can I start with one site?
+            [Container] 9x23  6:2406
+              TEXT: ⌄
+    [Frame 128] 1200x487  6:2408
+      [Heading 2] 1200x36  6:2409
+        TEXT: Your site data works across Birdscale.
+      [Container] 1200x449  6:2411
+        [Link] 288x269  6:2412
+          [Container] 288x24  6:2413
+            TEXT: Birdscale Earth.
+          [Background+Border] 288x191  6:2415
+            [HorizontalBorder] 258x23  6:2416
+              [Container] 90x12  6:2417
+                TEXT: Earth Restore
+              [Container] 42x12  6:2419
+                TEXT: ● live
+            [Overlay+Border] 258x59  6:2421
+              [Container] 236x15  6:2422
+                TEXT: Earth AI
+              TEXT: Prosopis regrowth on the north bank.
+          [Container] 288x19  6:2425
+            TEXT: Explore Earth →
+        [Link:margin] 288x341  6:2427
+          [Link] 288x269  6:2428
+            [Container] 288x24  6:2429
+              TEXT: Birdscale Landlord.
+            [Background+Border] 288x191  6:2431
+              [HorizontalBorder] 258x23  6:2432
+                [Container] 111x12  6:2433
+                  TEXT: My land · 4.2 ac
+                [Container] 44x12  6:2435
+                  TEXT: EN | த
+              [Overlay+Border] 258x59  6:2437
+                [Container] 236x15  6:2438
+                  TEXT: Geofence alert · 06:42
+                TEXT: Movement at the north boundary.
+            [Container] 288x19  6:2441
+              TEXT: Explore Landlord →
+        [Link:margin] 288x411  6:2443
+          [Link] 288x268  6:2444
+            [Container] 288x23  6:2445
+              TEXT: Carbon projects.
+            [Background+Border] 288x190  6:2447
+              [HorizontalBorder] 258x23  6:2448
+                [Container] 42x12  6:2449
+                  TEXT: ● dMRV
+                [Container] 69x12  6:2451
+                  TEXT: 4/4 checks
+              [Container] 258x63  6:2453
+                TEXT: › Baseline captured › Removal mapped › Evidence pack ready
+            [Container] 288x19  6:2455
+              TEXT: Carbon projects →
+        [Link:margin] 288x304  6:2457
+          [Link] 288x269  6:2458
+            [Container] 288x23  6:2459
+              TEXT: Expert services.
+            [Background+Border] 288x191  6:2461
+              [HorizontalBorder] 258x23  6:2462
+                [Container] 118x12  6:2463
+                  TEXT: ● Request a quote
+              [Container] 258x35  6:2465
+                TEXT: Surveys · Drone ops · Assets and BIM · Environment
+            [Container] 288x19  6:2467
+              TEXT: Expert services →
+    [Footer] 1280x675  6:2469
+  [Header - HEADER] 1280x61  6:2470
+    [Container] 1280x60  6:2471
+      [Link - Birdscale home:margin] 169x18  6:2472
+        [Link - Birdscale home] 149x18  6:2473
+          [SVG] 32x18  6:2474
+          [Container] 108x16  6:2476
+            TEXT: BIRDSCALE
+      [List] 657x40  6:2478
+        [Item] 92x40  6:2479
+          [Button] 92x40  6:2480
+            TEXT: Products
+            [SVG] 9x9  6:2482
+        [Item] 97x40  6:2484
+          [Button] 97x40  6:2485
+            TEXT: Industries
+            [SVG] 9x9  6:2487
+        [Item] 136x40  6:2489
+          [Button] 136x40  6:2490
+            TEXT: Carbon projects
+            [SVG] 9x9  6:2492
+        [Item] 133x40  6:2494
+          [Button] 133x40  6:2495
+            TEXT: Expert services
+            [SVG] 9x9  6:2497
+        [Item] 78x40  6:2499
+          [Button] 78x40  6:2500
+            TEXT: Pricing
+            [SVG] 9x9  6:2502
+        [Item] 101x40  6:2504
+          [Button] 101x40  6:2505
+            TEXT: Resources
+            [SVG] 9x9  6:2507
+      [Margin] 358x34  6:2509
+        [Container] 347x34  6:2510
+          [Link] 122x34  6:2511
+            TEXT: For landowners
+          [Link] 70x34  6:2513
+            TEXT: Login
+          [Link] 139x34  6:2515
+            TEXT: Request a demo

@@ -1,0 +1,33 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/2_fxnk36s8uq_.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/_next/static/chunks/0g25r4et8a2t-.js"
+c:"/_next/static/chunks/3y--nmiasknav.js"
+d:I[21887,["$b","$c"],"PricingCards"]
+e:"PricingEstimator"
+f:I[21887,["$b","$c"],"$e"]
+10:I[22016,["$b","$c"],""]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+:HL["/_next/static/chunks/02205fk6yh8h2.css","style"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","$Ld","0",{"b":{"blockType":"pricingCards","heading":"Priced three ways, because three different things are being sold.","intro":"Build is a subscription because a site is monitored continuously. Earth is packaged because a module has a defined scope. Landlord is by acre because that is the unit a landowner thinks in.","plans":[{"name":"Birdscale Build","basis":"Per site, per month, plus GST. The site is captured and reported on a cycle, so the price follows the cycle rather than the job.","price":"","priceApproved":false,"includes":[{"item":"Build 360, Build Safe and Build AI"},{"item":"Monthly capture and report pack"},{"item":"Start with one site, add more later"}],"linkLabel":"See what Build does","href":"/build"},{"name":"Birdscale Earth","basis":"Per package, plus GST. Published where the scope is predictable, quoted where it is not, which for Earth means cities and whole catchments.","price":"","priceApproved":false,"includes":[{"item":"Seven modules on one baseline"},{"item":"Published rates for a single site"},{"item":"Quoted for cities and catchments"}],"linkLabel":"See the seven modules","href":"/earth"},{"name":"Birdscale Landlord","basis":"Per acre, per year. The rate is published and the same for everyone, because a landowner comparing quotes should not have to negotiate.","price":"","priceApproved":false,"includes":[{"item":"Survey, geofence and monthly alerts"},{"item":"Land services ordered from the app"},{"item":"Estimate it below before you call"}],"linkLabel":"See what Landlord does","href":"/landlord"}]}}],["$","$Lf","1",{"b":{"blockType":"pricingEstimator","heading":"Work out roughly what it costs before you talk to anyone.","intro":"Move the controls. Nothing here is a quote.","showFigures":false,"notAQuoteTitle":"Not a quote","notAQuoteBody":"Rates have not been approved yet, so this page shows the shape of your requirement rather than a figure it cannot stand behind. The real number comes back within one working day.","ctas":[{"label":"Get the real number","href":"/contact","style":"primary"},{"label":"Request a quote","href":"/contact","style":"secondary"}]}}],["$","section","2",{"className":"section faq","children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"sec-head","data-reveal":true,"children":[["$","div",null,{"className":"sec-head-l","children":["$undefined",["$","h2",null,{"children":"Questions people actually ask."}]]}],"$undefined"]}],["$","div",null,{"className":"faq-list","data-reveal":true,"children":[["$","details",null,{"children":[["$","summary",null,{"children":["Can I see the raw capture behind any number?",["$","span",null,{"aria-hidden":"true","children":"+"}]]}],["$","p",null,{"children":"Yes, from anywhere in the product. Every figure in every view links back to the frame it came from, with its date. A number you cannot trace is not evidence."}]]}]]}]]}]}],["$","section","3",{"className":"section ctaband","children":["$","div",null,{"className":"wrap","children":["$","div",null,{"className":"ctaband-panel","data-reveal":true,"children":[["$","div",null,{"className":"ctaband-t","children":[["$","h2",null,{"children":"Tell us about the site."}],["$","p",null,{"children":["Two steps."," ",["$","span",null,{"children":"The first one decides who reads this and how fast you hear back."}]]}]]}],["$","div",null,{"className":"btn-row","children":[["$","$L10","0",{"href":"/contact","className":"btn btn-primary","children":"Tell us about the site →"}]]}]]}]}]}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/02205fk6yh8h2.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3y--nmiasknav.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"pricing","s":["resources","style-guide"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(frontend)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pricing · Birdscale · Birdscale"}],["$","meta","1",{"name":"description","content":"Priced three ways, because three different things are being sold."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.348xk9emufyhe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"o8MvxR1TFo2lMce6sVMBV"}
+13:null
+1c:true
+9:300
+9:C
+1b:0
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

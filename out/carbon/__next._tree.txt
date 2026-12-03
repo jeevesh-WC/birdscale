@@ -1,0 +1,12 @@
+:HL["/_next/static/chunks/3myzt7ft2mh8q.css","style"]
+:HL["/_next/static/media/200c53ab0c37600e-s.p.0ahpijy01mg2f.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/904fa7530cd94e54-s.p.24n1yy0zqaq9v.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/9e6813202f725814-s.p.2qijkc4_gtkq0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/02205fk6yh8h2.css","style"]
+:HL["/figma/why-icon-1.svg","image"]
+:HL["/figma/why-icon-2.svg","image"]
+:HL["/figma/why-icon-3.svg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"carbon","s":["resources","style-guide"]},"h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(frontend)","h":48,"c":"$Q2"}]]
+0:{"b":"o8MvxR1TFo2lMce6sVMBV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

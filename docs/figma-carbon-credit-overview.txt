@@ -1,0 +1,363 @@
+[Carbon Credit Overview] 1280x6372  6:5095
+  [Background+HorizontalBorder] 1280x49  6:5096
+    [Mask Group] 358x48  6:5097
+    [Mask Group] 358x48  6:5100
+    [Link] 579x32  6:5103
+      TEXT: The Periyanayagi Amman Lake dashboard is live: restoration tracked acre by acre. See it ›
+  [Frame 146] 1280x6221  6:5105
+    [Frame 215] 1280x931  6:5106
+      [Section] 1280x702  6:5107
+        [Container] 1280x702  6:5108
+          [Container] 1200x145  6:5109
+            [Container] 876x145  6:5110
+              [Heading 1] 876x60  6:5111
+                TEXT: Carbon credits, measured from day one.
+              TEXT: Restoration and invasive removal, biochar, and regenerative agriculture and rice, run with Invasive AI and cyber-physical removal machines, and 
+            [Container] 292x40  6:5114
+              [Link] 149x40  6:5115
+                TEXT: Start a project
+              [Link] 136x40  6:5117
+                TEXT: Our projects
+          [How the product connects] 1200x511  6:5119
+            [Background+Border] 300x228  6:5120
+              [HorizontalBorder] 298x30  6:5121
+                [Margin] 239x11  6:5125
+                  [Container] 152x11  6:5126
+                    TEXT: app.birdscale.* / carbon
+              [Container] 298x196  6:5128
+                [Container] 270x86  6:5129
+                  [Border] 131x86  6:5130
+                    [Container] 109x13  6:5131
+                      TEXT: Projects
+                    [Container] 109x26  6:5133
+                      TEXT: [X]
+                    TEXT: Small → active
+                  [Border] 131x86  6:5136
+                    [Container] 109x13  6:5137
+                      TEXT: Evidence
+                    [Container] 109x26  6:5139
+                      TEXT: 4/4
+                    TEXT: Small → checks
+                [Container] 270x72  6:5142
+            [Border] 730x224  6:5276
+              [Background] 300x81  6:5277
+                [Container] 264x21  6:5278
+                  TEXT: Earth dMRV
+                TEXT: Baseline · measure · verify
+              [Background] 168x13  6:5281
+                TEXT: Carbon project · [name]
+              [Container] 684x68  6:5283
+                [Background+Border] 219x68  6:5285
+                  [Container] 189x21  6:5286
+                    TEXT: Invasive AI
+                  [Container] 189x15  6:5288
+                    TEXT: patches mapped
+                    [Emphasis] 9x15  6:5290
+                      TEXT: ✓
+                [Background+Border] 219x68  6:5292
+                  [Container] 189x21  6:5293
+                    TEXT: Removal machines
+                  [Container] 189x15  6:5295
+                    TEXT: biomass cleared
+                    [Emphasis] 9x15  6:5297
+                      TEXT: ✓
+                [Background+Border] 219x68  6:5299
+                  [Container] 189x21  6:5300
+                    TEXT: Biochar kiln
+                  [Container] 189x15  6:5302
+                    TEXT: batches logged
+                    [Emphasis] 9x15  6:5304
+                      TEXT: ✓
+            [Paragraph+Background+Border+OverlayBlur] 270x83  6:5307
+              TEXT: Registry status
+              TEXT: Designed to align with CSI, Puro.earth and India CCTS. Status per project.
+      [Section] 1280x229  6:5310
+        [Link] 399x227  6:5311
+          [Container] 335x33  6:5312
+            TEXT: Can my land join a project?
+          [Container] 335x47  6:5314
+            TEXT: We assess eligibility first, then run the work and measure it. The land stays yours.
+          TEXT: Landowners →
+        [Link] 399x227  6:5317
+          [Container] 335x33  6:5318
+            TEXT: Can I verify the pipeline?
+          [Container] 335x47  6:5320
+            TEXT: Each project carries a locked baseline, a measured record and a published status.
+          [Emphasis] 335x28  6:5322
+            TEXT: Investors →
+        [Link] 399x227  6:5324
+          [Container] 335x33  6:5325
+            TEXT: What is behind the credit?
+          [Container] 335x47  6:5327
+            TEXT: A baseline, measured change and an honest registry status, per project.
+          [Emphasis] 335x28  6:5329
+            TEXT: Buyers →
+    [Section] 1280x1607  6:5331
+      [Container] 1200x83  6:5332
+        TEXT: One practice, four ways in.
+        [Container] 606x76  6:5334
+          TEXT: Every project starts with a measured baseline and ends with evidence a registry can check. The four below are not separate businesses, they are 
+      [Frame 148] 1200x317  6:5336
+        [Container] 449x200  6:5337
+          [Heading 3] 449x38  6:5338
+            TEXT: We fly the site
+          TEXT: Your date, your access. Our pilots or your own team.
+          [List] 449x95  6:5341
+            [Item] 449x21  6:5342
+              TEXT: Drone for the whole package
+            [Item] 449x21  6:5345
+              TEXT: 360° walkthrough for interiors
+            [Item] 449x21  6:5348
+              TEXT: Fixed cameras where the site needs them
+        [Container] 720x317  6:5351
+          [Figure] 348x316  6:5352
+            [Background+Border] 348x316  6:5353
+              TEXT: Real Capture
+          [Figure] 348x282  6:5356
+            [Background+Border] 348x281  6:5357
+              TEXT: Real capture, permission
+      [Frame 100] 1193x316  6:5360
+        [Frame 149] 720x316  6:5361
+          [Figure] 348x316  6:5362
+            [Background+Border] 348x316  6:5363
+              [Container] 90x34  6:5364
+                TEXT: Point cloud of the corridor
+            TEXT: Real output
+          [Figure] 348x281  6:5368
+            [Background+Border] 348x281  6:5369
+              [Container] 96x34  6:5370
+                TEXT: The model reading a frame
+            TEXT: Schematic
+        [Container] 449x206  6:5374
+          [Heading 3] 449x44  6:5375
+            TEXT: The AI reads it
+          TEXT: Compared against your plan, not against last month’s claim.
+          [List] 449x95  6:5378
+            [Item] 449x21  6:5379
+              TEXT: Aligned to your CAD or BIM model
+            [Item] 449x21  6:5382
+              TEXT: Compared against the previous cycle
+            [Item] 449x21  6:5385
+              TEXT: 24 detection classes on a construction site
+      [Frame 101] 1193x341  6:5388
+        [Container] 449x225  6:5389
+          [Heading 3] 449x44  6:5390
+            TEXT: Everything is measured
+          [Container] 365x38  6:5392
+            TEXT: Progress, quantities, deviations and breaches, each one located.
+          [List] 449x95  6:5394
+            [Item] 449x21  6:5395
+              TEXT: Progress by activity, floor or chainage
+            [Item] 449x21  6:5398
+              TEXT: Volumes to about ±5 cm
+            [Item] 449x21  6:5401
+              TEXT: Safety breaches with timestamps
+        [Container] 720x341  6:5404
+          [Figure] 422x316  6:5405
+            [Background+Border] 422x316  6:5406
+              [Container] 90x34  6:5407
+                TEXT: Point cloud of the corridor
+            TEXT: Real output
+          [Figure] 281x281  6:5411
+            [Background+Border] 281x281  6:5412
+              [Container] 96x34  6:5413
+                TEXT: The model reading a frame
+            TEXT: Schematic
+      [Article] 1200x342  6:5417
+        [Frame 102] 1200x341  6:5418
+          [Container] 720x341  6:5419
+            [Figure] 418x316  6:5420
+              [Background+Border] 418x316  6:5421
+                TEXT: Studio photo
+            [Figure] 278x276  6:5424
+              [Background+Border] 278x276  6:5425
+                [Container] 70x34  6:5426
+                  TEXT: Quantities spreadsheet
+                TEXT: Screenshot
+          [Container] 449x225  6:5430
+            [Heading 3] 449x44  6:5431
+              TEXT: Your pack is built
+            TEXT: One document your engineer, client and the authority all accept.
+            [List] 449x95  6:5434
+              [Item] 449x21  6:5435
+                TEXT: Progress report, submittable as it stands
+              [Item] 449x21  6:5438
+                TEXT: Quantities formatted for the RA bill
+              [Item] 449x21  6:5441
+                TEXT: The spreadsheet behind every figure
+    [Section] 1280x708  6:5444
+      [Container] 1280x532  6:5445
+        [Container] 1200x96  6:5446
+          TEXT: Where each path actually stands. Including the ones that are not ready.
+          TEXT: Carbon pages usually show what a project will be worth. This one shows where each path is today, because a buyer who finds out later has stopped
+        [Bento] 1200x396  6:5449
+          [Frame] 1200x190  6:5450
+            [Frame] 592x190  6:5451
+              [Frame 177] 560x158  6:5452
+                [Frame 178] 560x64  6:5453
+                  TEXT: Restoration and invasive removal
+                  TEXT: Lantana and Prosopis, cleared and replaced
+                [Code] 149x32  6:5456
+                  TEXT: In development
+            [Frame] 592x190  6:5458
+              [Frame 177] 560x158  6:5459
+                [Frame 178] 560x64  6:5460
+                  TEXT: Regenerative agriculture and rice
+                  TEXT: Soil carbon and paddy methane
+                [Code] 110x32  6:5463
+                  TEXT: India CCTS
+          [Frame] 1200x190  6:5465
+            [Frame] 592x190  6:5466
+              [Frame 177] 560x158  6:5467
+                [Frame 178] 560x83  6:5468
+                  TEXT: Point cloud
+                  TEXT: The processed cloud, for your own measurement or modelling.
+                [Code] 101x32  6:5471
+                  TEXT: XLSX, CSV
+            [Frame] 592x190  6:5473
+              [Frame 177] 560x158  6:5474
+                [Frame 178] 560x83  6:5475
+                  TEXT: Deviation list
+                  TEXT: Where built work departs from the model, each with a location.
+                [Code] 101x32  6:5478
+                  TEXT: XLSX, CSV
+    [Section] 1280x518  6:5480
+      [Container] 1200x96  6:5481
+        TEXT: Measured from day one, not estimated at the end.
+        TEXT: Every Carbon project runs on Earth dMRV: a locked baseline, measured change and an audit trail that survives somebody else checking it.
+      [Container] 1200x370  6:5484
+        [Container] 606x370  6:5485
+          [Container] 558x137  6:5486
+            [Container] 558x29  6:5487
+              TEXT: Restoration · area cleared
+            [Background+Border] 558x35  6:5489
+            [Emphasis] 558x41  6:5492
+              TEXT: Baseline at the left, measured change in red. Illustrative proportions, not project figures.
+          [Container] 558x137  6:5494
+            [Container] 558x29  6:5495
+              TEXT: Biochar · batches logged
+            [Background+Border] 558x35  6:5497
+            [Emphasis] 558x41  6:5500
+              TEXT: Replace both bars with the live numbers from the dashboard before this page ships.
+        [Ordered List] 570x330  6:5502
+          [Frame 207] 576x86  6:5504
+            [Frame 206] 517x86  6:5506
+              TEXT: Baseline first
+              TEXT: Satellite history and a drone survey before any work starts, locked so it cannot be revised later to flatter the result.
+          [Frame 210] 576x107  6:5509
+            [Frame 208] 517x107  6:5511
+              TEXT: Measured change
+              TEXT: Removal, planting and biochar measured from captures, not estimated from an assumption about how much a hectare usually holds.
+          [Frame 211] 576x86  6:5514
+            [Frame 209] 517x86  6:5516
+              TEXT: Honest status
+              TEXT: Registry status shown per project as it really is, including the projects that are still in development.
+    [Section] 1280x475  6:5519
+      TEXT: A path for everyone in the project.
+      [Overlay+Border] 1200x380  6:5521
+        [Article] 399x378  6:5522
+          [Frame 213] 335x254  6:5523
+            TEXT: For landowners
+            TEXT: Bring eligible land. We assess it, run the work and measure it, and Birdscale Landlord keeps watch over the land while the project runs.
+            [List] 335x95  6:5526
+              [Item] 335x21  6:5527
+                TEXT: Eligibility assessed before anything is promised
+              [Item] 335x21  6:5530
+                TEXT: The land stays yours throughout
+              [Item] 335x21  6:5533
+                TEXT: Monthly monitoring through Landlord
+          TEXT: For landowners →
+        [Article] 398x378  6:5537
+          [Frame 212] 334x231  6:5538
+            TEXT: For investors
+            TEXT: A pipeline where each project carries a locked baseline, a measured record and a registry status you can check yourself.
+            [List] 334x95  6:5541
+              [Item] 334x21  6:5542
+                TEXT: One baseline per project, set before work
+              [Item] 334x21  6:5545
+                TEXT: Measured change rather than modelled change
+              [Item] 334x21  6:5548
+                TEXT: Status published per project
+          TEXT: For investors →
+        [Article] 399x378  6:5552
+          [Frame 214] 335x275  6:5553
+            TEXT: For credit buyers
+            TEXT: Credits with a baseline and an honest status behind them, designed to align with CSI Global Artisan C-Sink, Puro.earth and India CCTS.
+            [List] 335x116  6:5556
+              [Item] 335x42  6:5557
+                TEXT: Nothing claimed as issued unless the registry says so
+              [Item] 335x21  6:5560
+                TEXT: Evidence pack per project
+              [Item] 335x21  6:5563
+                TEXT: Audit trail from baseline onward
+          TEXT: For buyers →
+    [Section] 1280x521  6:5567
+      [Heading 2] 1200x48  6:5568
+        TEXT: Questions people actually ask.
+      [HorizontalBorder] 1200x435  6:5570
+        [Details] 1200x119  6:5571
+          [Slot → Summary] 1200x62  6:5572
+            TEXT: Do I need a smartphone?
+            TEXT: +
+          TEXT: For the app, yes. If you would rather not use one, alerts can go to WhatsApp or email instead and the full record can be posted as a PDF. Severa
+        [Details] 1200x63  6:5576
+          [Slot → Summary] 1200x62  6:5577
+            TEXT: Is it really fully in Tamil?
+            TEXT: +
+        [Details] 1200x63  6:5580
+          [Slot → Summary] 1200x62  6:5581
+            TEXT: What if my documents and the survey disagree?
+            TEXT: +
+        [Details] 1200x63  6:5584
+          [Slot → Summary] 1200x62  6:5585
+            TEXT: Can my family see my land without seeing everything?
+            TEXT: +
+        [Details] 1200x63  6:5588
+          [Slot → Summary] 1200x62  6:5589
+            TEXT: What happens if I stop paying?
+            TEXT: +
+        [Details] 1200x63  6:5592
+          [Slot → Summary] 1200x62  6:5593
+            TEXT: How soon after the survey can I use it?
+            TEXT: +
+    [Footer] 1280x675  6:5596
+  [Header - HEADER] 1280x61  6:5597
+    [Container] 1280x60  6:5598
+      [Link - Birdscale home:margin] 169x18  6:5599
+        [Link - Birdscale home] 149x18  6:5600
+          [SVG] 32x18  6:5601
+          [Container] 108x16  6:5603
+            TEXT: BIRDSCALE
+      [List] 657x40  6:5605
+        [Item] 92x40  6:5606
+          [Button] 92x40  6:5607
+            TEXT: Products
+            [SVG] 9x9  6:5609
+        [Item] 97x40  6:5611
+          [Button] 97x40  6:5612
+            TEXT: Industries
+            [SVG] 9x9  6:5614
+        [Item] 136x40  6:5616
+          [Button] 136x40  6:5617
+            TEXT: Carbon projects
+            [SVG] 9x9  6:5619
+        [Item] 133x40  6:5621
+          [Button] 133x40  6:5622
+            TEXT: Expert services
+            [SVG] 9x9  6:5624
+        [Item] 78x40  6:5626
+          [Button] 78x40  6:5627
+            TEXT: Pricing
+            [SVG] 9x9  6:5629
+        [Item] 101x40  6:5631
+          [Button] 101x40  6:5632
+            TEXT: Resources
+            [SVG] 9x9  6:5634
+      [Margin] 358x34  6:5636
+        [Container] 347x34  6:5637
+          [Link] 122x34  6:5638
+            TEXT: For landowners
+          [Link] 70x34  6:5640
+            TEXT: Login
+          [Link] 139x34  6:5642
+            TEXT: Request a demo

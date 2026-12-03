@@ -1,0 +1,42 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/2_fxnk36s8uq_.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+f:"/_next/static/chunks/0g25r4et8a2t-.js"
+10:I[22016,["$f"],""]
+12:I[97367,["$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+1a:I[27201,["$4"],"IconMark"]
+:HL["/_next/static/chunks/0n4vw7p6n-axm.css","style"]
+8:X
+8:C
+9:X
+11:T508,<p>Most owners find out about encroachment late. Not because nobody noticed, but because noticing is somebody else&#39;s job and that somebody has their own land to look after.</p>
+<h2>A document is not a boundary</h2>
+<p>A sale deed records a transaction. It does not tell you where the line sits on the ground today, and it will not tell you when something crosses it. The gap between what the paper says and what the ground shows is where most disputes live.</p>
+<h2>What a surveyed boundary gives you</h2>
+<p>A surveyed boundary is a line someone walked, recorded against your documents, and held. Once it exists, a capture from above can be compared against it, and the comparison is a measurement rather than an opinion.</p>
+<h2>Capture every cycle, not every crisis</h2>
+<p>The value is in the rhythm. A quiet cycle is information too: it tells you that for that month, nothing crossed the line. A record made only when somebody is already worried is a record with holes in exactly the places you will later need it.</p>
+<h2>What to do before you need it</h2>
+<p>Get the boundary surveyed while nothing is in dispute. Establish the dated baseline. Nominate the people who should see alerts. All of it is cheaper and far less fraught before there is an argument than after one.</p>
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"art","children":[["$","div",null,{"className":"wrap","children":[["$","nav",null,{"className":"art-crumb","children":[["$","$L10",null,{"href":"/resources/blog","children":"Resources"}]," / ",["$","span",null,{"children":"Field notes"}]]}],["$","h1",null,{"children":"Protecting land from encroachment"}],["$","p",null,{"className":"art-sub","children":"What a surveyed boundary gives you that a document does not, and why the rhythm of capture matters more than the resolution."}],["$","div",null,{"className":"art-by","children":[["$","span",null,{"children":[["$","b",null,{"children":"Author to confirm"}],""]}],["$","span",null,{"children":"10 November 2026"}],["$","span",null,{"children":[1," min read"]}]]}]]}],"$undefined",["$","div",null,{"className":"wrap art-body","children":["$","div",null,{"className":"art-prose","children":[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$11"}}],["$","p",null,{"className":"art-disc","children":"This is general information, not legal advice. Speak to a lawyer about your own matter."}]]}]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0n4vw7p6n-axm.css","precedence":"next"}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"protecting-land-from-encroachment","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"blog","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"resources","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(frontend)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Protecting land from encroachment · Birdscale"}],["$","meta","1",{"name":"description","content":"What a surveyed boundary gives you that a document does not, and why the rhythm of capture matters more than the resolution."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.348xk9emufyhe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"o8MvxR1TFo2lMce6sVMBV"}
+14:null
+1d:true
+9:300
+9:C
+1c:0
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+15:"$undefined"

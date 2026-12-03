@@ -1,0 +1,174 @@
+/* ──────────────────────────────────────────────────────────────
+   Header. Values measured from Figma node 6:234 via get_design_context.
+   ────────────────────────────────────────────────────────────── */
+.announce{position:relative;min-height:36px;padding:8px 16px;background:var(--bg);
+  border-bottom:1px solid #232428;display:flex;align-items:center;justify-content:center;
+  overflow:clip}
+.announce-glow{position:absolute;top:0;bottom:0;filter:blur(15px);opacity:.75;pointer-events:none}
+/* Figma: a 253x26 ellipse, solid to 35.4% of its radius then out by 46%,
+   blurred 15px at 75% opacity, inside a band covering 28% of the bar. */
+.announce-glow.l{left:0;right:72%;
+  background:radial-gradient(253px 26px at 50% 50%,
+    rgba(232,52,58,1) 35.4%,rgba(232,52,58,0) 46%)}
+.announce-glow.r{left:72%;right:0;
+  background:radial-gradient(253px 26px at 50% 50%,
+    rgba(63,224,160,1) 35.4%,rgba(63,224,160,0) 46%)}
+.announce-in{position:relative;z-index:1;text-align:center;text-decoration:none;color:#fff;
+  font-family:var(--font-primary);font-weight:var(--w-regular);font-size:var(--t-body);line-height:1.4;letter-spacing:-.01em}
+.announce-in:hover{opacity:.85}
+
+.hdr{position:sticky;top:0;z-index:40;background:#000;border-bottom:1px solid #232428;
+  padding-block:16px}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:16px;
+  max-width:1440px;margin-inline:auto;padding-inline:40px;width:100%}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--fg);flex:0 0 auto;
+  padding-right:20px}
+.brand span{font-family:var(--font-primary);font-weight:var(--w-semibold);font-size:var(--t-body);
+  line-height:1;letter-spacing:.14em}
+
+.nav{flex:0 1 auto}
+.nav ul{display:flex;list-style:none;margin:0;padding:0}
+.nav li{position:relative}
+.nav a,.nav button{display:flex;align-items:center;justify-content:center;gap:5px;
+  min-height:40px;padding-inline:8px;border:0;background:none;
+  font-family:var(--font-primary);font-weight:var(--w-regular);font-size:var(--t-body);
+  letter-spacing:-.01em;color:var(--fg-2);text-decoration:none;cursor:pointer;white-space:nowrap}
+.nav a:hover,.nav button:hover{color:var(--fg)}
+.menu{position:absolute;top:calc(100% + 8px);left:0;min-width:300px;padding:8px;
+  background:#0c0d10;border:1px solid #232428;box-shadow:0 18px 44px rgba(0,0,0,.6);
+  opacity:0;visibility:hidden;transition:opacity .15s}
+.has-menu:hover .menu,.has-menu:focus-within .menu{opacity:1;visibility:visible}
+.menu a{display:block;padding:10px 12px;min-height:0}
+.menu strong{display:block;color:var(--fg);font-size:var(--t-body);font-weight:var(--w-semibold);font-family:var(--font-primary)}
+.menu span{display:block;color:var(--mute);font-size:var(--t-body);margin-top:4px;line-height:1.45}
+
+.hdr-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.act{display:inline-flex;align-items:center;justify-content:center;
+  font-family:var(--font-primary);font-size:var(--t-body);text-decoration:none;white-space:nowrap}
+.act-quiet{padding:10px;font-weight:400;color:var(--fg-2)}
+.act-quiet:hover{color:var(--fg)}
+.act-outlined{height:var(--btn-h-sm);padding-inline:var(--s-4);border:1px solid var(--line-btn);
+  color:#fff;font-weight:var(--w-medium);letter-spacing:-.01em}
+.act-outlined:hover{border-color:#fff}
+.act-filled{height:var(--btn-h-sm);padding-inline:var(--s-4);background:#fff;color:var(--fg-invert);
+  font-weight:var(--w-medium);letter-spacing:-.01em}
+.act-filled:hover{background:#ececec}
+
+@media(max-width:1200px){
+  .nav{display:none}
+}
+@media(max-width:700px){
+  .hdr-in{padding-inline:20px}
+  .act-quiet{display:none}
+}
+@media(max-width:860px){
+  /* the bar cannot hold the logo, a label-length button and the menu trigger
+     at once, so below here the actions move into the menu, where they sit at
+     the bottom as full-width buttons. Every page also ends with a CTA band,
+     so nothing is lost. */
+  .act{display:none}
+  .hdr-actions{gap:0}
+}
+
+/* ---------- footer ---------- */
+/* Measured from Figma 6:17. The footer sits on the page background with no
+   fill of its own; only the legal row carries a rule. */
+.ftr{background:transparent;border-top:0;padding-block:64px 0}
+.ftr-in{max-width:var(--wrap-wide)}
+.ftr-top{display:flex;gap:var(--s-8);align-items:flex-start;margin-bottom:var(--s-10)}
+.ftr-brand{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:13.25px}
+.ftr-mark{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
+.ftr-mark span{font-family:var(--display);font-weight:var(--w-semibold);font-size:var(--t-h4);
+  letter-spacing:2.24px;color:var(--fg-2)}
+.ftr-blurb{margin:0;max-width:280px;font-size:var(--t-body);line-height:19.5px;color:var(--mute)}
+
+.ftr-cols{display:flex;gap:var(--s-8);flex-wrap:wrap}
+.ftr-col{flex:0 0 190px;width:190px;display:flex;flex-direction:column;gap:18px}
+.ftr-cols h4{margin:0;font-family:var(--display);font-weight:var(--w-regular);
+  font-size:18px;line-height:1.2;text-transform:uppercase;letter-spacing:0;color:var(--fg)}
+.ftr-cols ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--s-4)}
+.ftr-cols a,.ftr-cols li>span{color:var(--fg-2);text-decoration:none;font-size:var(--t-body);
+  line-height:21px;display:block}
+.ftr-cols li>span{color:var(--mute)}
+.ftr-cols a:hover{color:var(--fg)}
+
+.ftr-bot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;
+  gap:var(--s-4) var(--s-6);padding-block:var(--s-6);border-top:1px solid var(--line-hair);
+  font-size:var(--t-body);line-height:19.5px;color:var(--fg-2)}
+.ftr-policy{margin:0}
+.ftr-bot a{color:var(--fg-2);text-decoration:none}
+.ftr-bot a:hover{color:var(--fg)}
+@media(max-width:1100px){
+  .ftr-top{flex-wrap:wrap}
+  .ftr-brand{flex:1 1 100%}
+}
+@media(max-width:620px){
+  .ftr-col{flex:1 1 45%;width:auto}
+  .ftr-bot{flex-direction:column}
+}
+@media(max-width:860px){ .ftr-top{grid-template-columns:1fr;gap:32px} }
+
+/* ── mobile navigation ───────────────────────────────────────────────────
+   Takes over from .nav below 1200px. A full-height panel rather than a
+   dropdown, because the nav has nested sections and a menu inside a menu on a
+   phone is unusable. */
+
+.mnav-trigger{display:none;position:relative;z-index:60;
+  width:44px;height:44px;flex:0 0 44px;   /* a real tap target */
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  background:none;border:1px solid var(--line-btn);cursor:pointer;padding:0}
+.mnav-trigger span{display:block;width:18px;height:1px;background:var(--fg);
+  transition:transform var(--t-fast) var(--ease-out), opacity var(--t-fast) linear}
+/* the three rules fold into a cross rather than being swapped for an icon */
+.mnav-trigger.on span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.mnav-trigger.on span:nth-child(2){opacity:0}
+.mnav-trigger.on span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+.mnav{position:fixed;inset:0;z-index:50;background:var(--bg);
+  transform:translateX(100%);
+  transition:transform var(--t-mid) var(--ease-out), visibility 0s linear var(--t-mid);
+  visibility:hidden;overflow-y:auto;overscroll-behavior:contain;
+  padding:calc(var(--hdr-h) + 16px) 20px 40px}
+.mnav.on{transform:none;visibility:visible;transition-delay:0s}
+.mnav-in{display:flex;flex-direction:column;min-height:100%;gap:var(--s-8)}
+
+.mnav-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.mnav-list>li{border-bottom:1px solid var(--line)}
+
+.mnav-link,.mnav-sec{display:flex;width:100%;align-items:center;justify-content:space-between;
+  gap:16px;padding:18px 0;min-height:56px;
+  background:none;border:0;cursor:pointer;text-decoration:none;text-align:left;
+  font-family:var(--display);font-weight:var(--w-medium);font-size:var(--t-h4);
+  line-height:1.2;color:var(--fg);
+  transition:color var(--t-fast) var(--ease)}
+.mnav-link:hover,.mnav-sec:hover,.mnav-sec.on{color:var(--red)}
+
+.mnav-plus{font-size:24px;line-height:1;color:var(--mute);display:inline-block;
+  transition:rotate var(--t-mid) var(--ease-out), color var(--t-fast) var(--ease)}
+.mnav-sec.on .mnav-plus{rotate:135deg;color:var(--red)}
+
+.mnav-sub{list-style:none;margin:0 0 12px;padding:0;
+  border-left:1px solid var(--line-2);padding-left:16px}
+.mnav-sub li{animation:mnavIn var(--t-mid) var(--ease-out) backwards;animation-delay:var(--d,0ms)}
+.mnav-sub a{display:block;padding:12px 0;min-height:48px;text-decoration:none}
+.mnav-sub strong{display:block;font-family:var(--display);font-weight:var(--w-medium);
+  font-size:var(--t-body);color:var(--fg-2);transition:color var(--t-fast) var(--ease)}
+.mnav-sub a:hover strong{color:var(--fg)}
+.mnav-sub span{display:block;margin-top:2px;font-size:var(--t-body);line-height:1.4;color:var(--mute)}
+
+.mnav-actions{margin-top:auto;display:flex;flex-direction:column;gap:12px}
+.mnav-actions .btn{width:100%}
+
+@keyframes mnavIn{
+  from{opacity:0;transform:translateY(-6px)}
+  to{opacity:1;transform:none}
+}
+
+@media(max-width:1200px){
+  .mnav-trigger{display:flex}
+}
+@media(prefers-reduced-motion: reduce){
+  .mnav{transition-duration:.001ms}
+  .mnav-sub li{animation:none}
+  .mnav-trigger span{transition-duration:.001ms}
+}

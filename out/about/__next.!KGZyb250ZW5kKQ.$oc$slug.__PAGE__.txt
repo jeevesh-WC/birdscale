@@ -1,0 +1,33 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/2_fxnk36s8uq_.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/_next/static/chunks/0g25r4et8a2t-.js"
+c:"/_next/static/chunks/3y--nmiasknav.js"
+d:I[22016,["$b","$c"],""]
+e:I[97367,["$4"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$4"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$4"],"$14"]
+16:I[27201,["$4"],"IconMark"]
+:HL["/figma/why-icon-1.svg","image"]
+:HL["/figma/why-icon-2.svg","image"]
+:HL["/figma/why-icon-3.svg","image"]
+:HL["/_next/static/chunks/02205fk6yh8h2.css","style"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section","0",{"className":"hero","children":[null,["$","div",null,{"className":"wrap hero-in","data-reveal":true,"children":[["$","p",null,{"className":"hero-eyebrow","children":"About"}],["$","h1",null,{"children":["We measure what everyone else estimates.","$undefined"]}],["$","p",null,{"className":"hero-body","children":"Birdscale captures sites from orbit to the ground and turns what comes back into decisions, with the evidence attached."}],null]}]]}],["$","section","1",{"className":"section statement tone-mint","children":[["$","span",null,{"className":"statement-glow","aria-hidden":"true"}],["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"statement-head","data-reveal":true,"children":[["$","h2",null,{"children":"How we work."}],["$","div",null,{"className":"statement-head-r","children":[["$","p",null,{"className":"lede","children":"Three habits that decide whether a measurement is worth anything."}],null]}]]}],["$","div",null,{"className":"statement-grid","data-reveal":"stagger","children":[["$","div","0",{"className":"statement-card","children":[["$","img",null,{"className":"statement-ico","src":"/figma/why-icon-1.svg","alt":"","aria-hidden":"true"}],["$","div",null,{"className":"statement-card-t","children":[["$","h3",null,{"children":"Same path, every cycle"}],["$","p",null,{"children":"A comparison only means something when the camera did not move."}]]}]]}],["$","div","1",{"className":"statement-card","children":[["$","img",null,{"className":"statement-ico","src":"/figma/why-icon-2.svg","alt":"","aria-hidden":"true"}],["$","div",null,{"className":"statement-card-t","children":[["$","h3",null,{"children":"Traceable to the frame"}],["$","p",null,{"children":"Every number links back to the capture it came from, with its date."}]]}]]}],["$","div","2",{"className":"statement-card","children":[["$","img",null,{"className":"statement-ico","src":"/figma/why-icon-3.svg","alt":"","aria-hidden":"true"}],["$","div",null,{"className":"statement-card-t","children":[["$","h3",null,{"children":"Yours to take"}],["$","p",null,{"children":"The captures, the measurements and the packs belong to you."}]]}]]}]]}]]}]]}],["$","section","2",{"className":"section rtx is-prose","children":["$","div",null,{"className":"wrap","children":["$","div",null,{"className":"rtx-body","dangerouslySetInnerHTML":{"__html":"<h2>Where we are</h2><p>Coimbatore and Chennai, working across Tamil Nadu and the wider country.</p><h2>The team</h2><p>Team profiles are being written. If you want to know who would be on your project, <a href=\"/contact/\">ask us</a> and we will tell you.</p>"}}]}]}],["$","section","3",{"className":"section ctaband","children":["$","div",null,{"className":"wrap","children":["$","div",null,{"className":"ctaband-panel","data-reveal":true,"children":[["$","div",null,{"className":"ctaband-t","children":[["$","h2",null,{"children":"Start with one site."}],["$","p",null,{"children":["Tell us what you are working on."," ",["$","span",null,{"children":"We reply within one working day."}]]}]]}],["$","div",null,{"className":"btn-row","children":[["$","$Ld","0",{"href":"/contact","className":"btn btn-sky","children":"Request a demo"}],["$","$Ld","1",{"href":"/contact","className":"btn btn-ink","children":"Request a quote"}],["$","$Ld","2",{"href":"/contact","className":"btn btn-signal","children":"WhatsApp us"}]]}]]}]}]}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/02205fk6yh8h2.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3y--nmiasknav.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"about","s":["resources","style-guide"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(frontend)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"About · Birdscale · Birdscale"}],["$","meta","1",{"name":"description","content":"A geospatial intelligence company working across construction, land and water in Tamil Nadu and beyond."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.348xk9emufyhe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"a":"$@18","u":"$@19","b":"o8MvxR1TFo2lMce6sVMBV"}
+10:null
+19:true
+9:300
+9:C
+18:0
+7:"$undefined"
+17:"$undefined"
+11:"$undefined"
