@@ -1,5 +1,6 @@
 'use client'
 import { useEffect } from 'react'
+import { usePathname } from 'next/navigation'
 import './motion.css'
 import './interactions.css'
 
@@ -18,6 +19,10 @@ import './interactions.css'
  * without JavaScript because the hidden state is only applied once this mounts.
  */
 export function MotionRoot() {
+  /* The layout persists across client navigations, so the observers must be
+     rebuilt per route or the new page's [data-reveal] elements stay hidden. */
+  const pathname = usePathname()
+
   useEffect(() => {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     document.documentElement.classList.add('motion-ready')
@@ -105,7 +110,7 @@ export function MotionRoot() {
       counters.disconnect()
       window.removeEventListener('scroll', onScroll)
     }
-  }, [])
+  }, [pathname])
 
   return null
 }
